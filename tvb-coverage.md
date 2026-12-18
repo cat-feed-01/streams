@@ -1,12 +1,12 @@
-# TVB coverage — 2026-12-18T01:01:54Z
+# TVB coverage — 2026-12-18T11:17:41Z
 
-tvb-yt.json: **1712 series** (previous file: 1712); new additions: 0; removed: 0 (dedupe: 179)
+tvb-yt.json: **1712 series** (previous file: 1712); new additions: 0; removed: 0 (dedupe: 180)
 
 | channel | playlists on YouTube | in file | excluded | gone from tab |
 |---|---|---|---|---|
 | TVB_Vietnam | 1380 | 1282 | 98 | 2 |
 | tvbsitcomvietnam | 14 | 14 | 0 | 0 |
-| tvb_kenhkinhdien | 158 | 153 | 5 | 0 |
+| tvb_kenhkinhdien | 159 | 153 | 6 | 0 |
 | tvbtuyentapdacsac | 339 | 69 | 270 | 0 |
 | tvbduyentinh | 95 | 85 | 10 | 0 |
 | rapphimso9 | 4 | 4 | 0 | 0 |
@@ -14,11 +14,11 @@ tvb-yt.json: **1712 series** (previous file: 1712); new additions: 0; removed: 0
 
 Exclusion reasons (all channels):
 - filter: 263
-- dedupe: 179
+- dedupe: 180
 
 ## New additions (0)
 
-## Dedupe (179 copies collapsed)
+## Dedupe (180 copies collapsed)
 - [members/TVB_Vietnam] Đối Tác Hôn Nhân → kept PLIUQoPEXR_es (TVB_Vietnam/gold)
 - [free/tvbduyentinh] Tình Yêu Không Ranh Giới → kept PLV7lKNQfdlJI (TVB_Vietnam/gold)
 - [free/tvbduyentinh] Phong Cách Đàn Ông → kept PLNvZgSiHfE3I (TVB_Vietnam/gold)
@@ -134,12 +134,12 @@ Exclusion reasons (all channels):
 - [free/tvbtuyentapdacsac] Mạt Đại Ngự Y → kept PLirxsEkduv0M_oHUEVCTNdZTJ5oS3YEOp (TVB_Vietnam/gold)
 - [free/tvblivecung] Du Kiếm Giang Hồ → kept PLirxsEkduv0OHMT6PV_Qrj4yNZPpb6zSE (TVB_Vietnam/gold)
 - [free/tvblivecung] Nhật Ký Trinh Sát Hình Sự → kept PLirxsEkduv0PuOaDGq6H8Js_hx9Ybphuc (TVB_Vietnam/gold)
+- [free/tvb_kenhkinhdien] Anh Hùng Thủy Hử → kept PLirxsEkduv0OJPlHCCyqXfkhlc141RY0- (TVB_Vietnam/gold)
 - [free/tvbtuyentapdacsac] 30 Ngày Điều Tra → kept PLirxsEkduv0PAFkWxjLk4UKLoJ6qmDnXj (TVB_Vietnam/gold)
 - [free/tvbtuyentapdacsac] Khám Phá Cõi Âm → kept PLirxsEkduv0NiD2qRIa6FE4CJndQ1vLhC (TVB_Vietnam/gold)
 - [free/tvbtuyentapdacsac] Truyện Từ Thế Giới Bên Kia → kept PLirxsEkduv0OC745FVXjpRrMUY0ZoD0XY (TVB_Vietnam/gold)
 - [free/tvbtuyentapdacsac] Tiết Đinh San → kept PLirxsEkduv0Ocnld5DfMGB6vlu4BNwxrg (TVB_Vietnam/gold)
-- [free/tvbtuyentapdacsac] Cương Thi Đạo Trưởng II → kept PLirxsEkduv0MVs79n97GuSuqfJVfUIRMA (TVB_Vietnam/gold)
-- … and 59 more (full list in tvb-coverage.json)
+- … and 60 more (full list in tvb-coverage.json)
 - KEPT SEPARATE: toa an luong tam (1994): same title+year matched to different tmdbIds (different films sharing a name) — kept separate
 - KEPT SEPARATE: than dieu dai hiep (1983): same title+year matched to different tmdbIds (different films sharing a name) — kept separate
 - KEPT SEPARATE: ma nu si tinh (None): same title+year matched to different tmdbIds (different films sharing a name) — kept separate
@@ -163,6 +163,6 @@ Resolved titles: 803; claimed by a series in the file: 638; unclaimed: 165 (foun
 - FOUND-NOT-IN-FILE: Thiên Tử Đồ Long (tmdb 109197): PLVY6WCT1_gMVS4nUl0B34SONnbweoT-cg [clips/tvbtuyentapdacsac], PLVY6WCT1_gMXNXz_yhGTUrxP5VO2UCm7- [clips/tvbtuyentapdacsac]
 - FOUND-NOT-IN-FILE: Đội Chống Tệ Nạn (tmdb 87621): PLVY6WCT1_gMUNE64eu4FSaz9hxXkLKeVV [clips/tvbtuyentapdacsac]
 
-## Warnings: 4 partial fetches (fetched notably fewer episodes than the catalogue lists — usually videos deleted/private on YouTube's side); details in tvb-coverage.json
+## Warnings: 41 partial fetches (fetched notably fewer episodes than the catalogue lists — usually videos deleted/private on YouTube's side); details in tvb-coverage.json
 
-Loose-video probe: 2026-12-17T11:13:01Z (per-channel findings in tvb-coverage.json)
+Loose-video probe: 2026-12-18T11:13:18Z (per-channel findings in tvb-coverage.json)
