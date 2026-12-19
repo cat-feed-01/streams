@@ -1,6 +1,6 @@
-# TVB coverage — 2026-12-19T01:01:45Z
+# TVB coverage — 2026-12-19T11:17:13Z
 
-tvb-yt.json: **1712 series** (previous file: 1712); new additions: 0; removed: 0 (dedupe: 180)
+tvb-yt.json: **1712 series** (previous file: 1712); new additions: 1; removed: 1 (dedupe: 181)
 
 | channel | playlists on YouTube | in file | excluded | gone from tab |
 |---|---|---|---|---|
@@ -8,17 +8,18 @@ tvb-yt.json: **1712 series** (previous file: 1712); new additions: 0; removed: 0
 | tvbsitcomvietnam | 14 | 14 | 0 | 0 |
 | tvb_kenhkinhdien | 159 | 153 | 6 | 0 |
 | tvbtuyentapdacsac | 339 | 69 | 270 | 0 |
-| tvbduyentinh | 95 | 85 | 10 | 0 |
+| tvbduyentinh | 94 | 84 | 10 | 1 |
 | rapphimso9 | 4 | 4 | 0 | 0 |
-| tvblivecung | 162 | 103 | 59 | 0 |
+| tvblivecung | 164 | 104 | 60 | 0 |
 
 Exclusion reasons (all channels):
 - filter: 263
-- dedupe: 180
+- dedupe: 181
 
-## New additions (0)
+## New additions (1)
+- [free/tvblivecung] Nộ Hỏa Cừu Non — 20 eps (PLeIKVi1uQic4)
 
-## Dedupe (180 copies collapsed)
+## Dedupe (181 copies collapsed)
 - [members/TVB_Vietnam] Đối Tác Hôn Nhân → kept PLIUQoPEXR_es (TVB_Vietnam/gold)
 - [free/tvbduyentinh] Tình Yêu Không Ranh Giới → kept PLV7lKNQfdlJI (TVB_Vietnam/gold)
 - [free/tvbduyentinh] Phong Cách Đàn Ông → kept PLNvZgSiHfE3I (TVB_Vietnam/gold)
@@ -139,7 +140,7 @@ Exclusion reasons (all channels):
 - [free/tvbtuyentapdacsac] Khám Phá Cõi Âm → kept PLirxsEkduv0NiD2qRIa6FE4CJndQ1vLhC (TVB_Vietnam/gold)
 - [free/tvbtuyentapdacsac] Truyện Từ Thế Giới Bên Kia → kept PLirxsEkduv0OC745FVXjpRrMUY0ZoD0XY (TVB_Vietnam/gold)
 - [free/tvbtuyentapdacsac] Tiết Đinh San → kept PLirxsEkduv0Ocnld5DfMGB6vlu4BNwxrg (TVB_Vietnam/gold)
-- … and 60 more (full list in tvb-coverage.json)
+- … and 61 more (full list in tvb-coverage.json)
 - KEPT SEPARATE: toa an luong tam (1994): same title+year matched to different tmdbIds (different films sharing a name) — kept separate
 - KEPT SEPARATE: than dieu dai hiep (1983): same title+year matched to different tmdbIds (different films sharing a name) — kept separate
 - KEPT SEPARATE: ma nu si tinh (None): same title+year matched to different tmdbIds (different films sharing a name) — kept separate
@@ -163,6 +164,6 @@ Resolved titles: 803; claimed by a series in the file: 638; unclaimed: 165 (foun
 - FOUND-NOT-IN-FILE: Thiên Tử Đồ Long (tmdb 109197): PLVY6WCT1_gMVS4nUl0B34SONnbweoT-cg [clips/tvbtuyentapdacsac], PLVY6WCT1_gMXNXz_yhGTUrxP5VO2UCm7- [clips/tvbtuyentapdacsac]
 - FOUND-NOT-IN-FILE: Đội Chống Tệ Nạn (tmdb 87621): PLVY6WCT1_gMUNE64eu4FSaz9hxXkLKeVV [clips/tvbtuyentapdacsac]
 
-## Warnings: 4 partial fetches (fetched notably fewer episodes than the catalogue lists — usually videos deleted/private on YouTube's side); details in tvb-coverage.json
+## Warnings: 41 partial fetches (fetched notably fewer episodes than the catalogue lists — usually videos deleted/private on YouTube's side); details in tvb-coverage.json
 
-Loose-video probe: 2026-12-18T11:13:18Z (per-channel findings in tvb-coverage.json)
+Loose-video probe: 2026-12-19T11:12:49Z (per-channel findings in tvb-coverage.json)
