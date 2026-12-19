@@ -1,6 +1,6 @@
-# TVB coverage — 2026-12-19T11:17:13Z
+# TVB coverage — 2026-12-19T13:01:29Z
 
-tvb-yt.json: **1712 series** (previous file: 1712); new additions: 1; removed: 1 (dedupe: 181)
+tvb-yt.json: **1712 series** (previous file: 1712); new additions: 0; removed: 0 (dedupe: 181)
 
 | channel | playlists on YouTube | in file | excluded | gone from tab |
 |---|---|---|---|---|
@@ -8,7 +8,7 @@ tvb-yt.json: **1712 series** (previous file: 1712); new additions: 1; removed: 1
 | tvbsitcomvietnam | 14 | 14 | 0 | 0 |
 | tvb_kenhkinhdien | 159 | 153 | 6 | 0 |
 | tvbtuyentapdacsac | 339 | 69 | 270 | 0 |
-| tvbduyentinh | 94 | 84 | 10 | 1 |
+| tvbduyentinh | 94 | 84 | 10 | 0 |
 | rapphimso9 | 4 | 4 | 0 | 0 |
 | tvblivecung | 164 | 104 | 60 | 0 |
 
@@ -16,8 +16,7 @@ Exclusion reasons (all channels):
 - filter: 263
 - dedupe: 181
 
-## New additions (1)
-- [free/tvblivecung] Nộ Hỏa Cừu Non — 20 eps (PLeIKVi1uQic4)
+## New additions (0)
 
 ## Dedupe (181 copies collapsed)
 - [members/TVB_Vietnam] Đối Tác Hôn Nhân → kept PLIUQoPEXR_es (TVB_Vietnam/gold)
@@ -164,6 +163,6 @@ Resolved titles: 803; claimed by a series in the file: 638; unclaimed: 165 (foun
 - FOUND-NOT-IN-FILE: Thiên Tử Đồ Long (tmdb 109197): PLVY6WCT1_gMVS4nUl0B34SONnbweoT-cg [clips/tvbtuyentapdacsac], PLVY6WCT1_gMXNXz_yhGTUrxP5VO2UCm7- [clips/tvbtuyentapdacsac]
 - FOUND-NOT-IN-FILE: Đội Chống Tệ Nạn (tmdb 87621): PLVY6WCT1_gMUNE64eu4FSaz9hxXkLKeVV [clips/tvbtuyentapdacsac]
 
-## Warnings: 41 partial fetches (fetched notably fewer episodes than the catalogue lists — usually videos deleted/private on YouTube's side); details in tvb-coverage.json
+## Warnings: 4 partial fetches (fetched notably fewer episodes than the catalogue lists — usually videos deleted/private on YouTube's side); details in tvb-coverage.json
 
 Loose-video probe: 2026-12-19T11:12:49Z (per-channel findings in tvb-coverage.json)
