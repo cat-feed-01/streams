@@ -1,11 +1,11 @@
 #EXTM3U
-#EXTINF:-1 group-title="Updated 21/12 02:39", Updated 21/12 02:39
+#EXTINF:-1 group-title="Updated 21/12 02:53", Updated 21/12 02:53
 https://freem3u.xyz/static/no-signal/low.m3u8
  
  
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/3931_schalke-04.jpg" group-title="Khô Gà TV" , 07:30 21/12 ⚽ Schalke vs B. Monchengladbach (BLV Khô Cá) [hls] 
+#EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/3931_schalke-04.jpg" group-title="Khô Gà TV" , 🟢 07:30 21/12 ⚽ Schalke vs B. Monchengladbach (BLV Khô Cá) [hls] 
 #EXTVLCOPT:http-referrer=https://khoga1.live/
 https://livecdn321.cdnfastter.xyz/live/live_062e5de010/index.m3u8?token=M6vDly-jvMUtRrO3xVQUwWJozWVPDQ0yVqDBWtZUbgM&expires=1852800615
 
@@ -13,7 +13,7 @@ https://livecdn321.cdnfastter.xyz/live/live_062e5de010/index.m3u8?token=M6vDly-j
 #EXTVLCOPT:http-referrer=https://khoga1.live/
 https://livecdn321.cdnfastter.xyz/live/live_5e3f2549e4/index.m3u8?token=pCk_XLBJTDboKaC3LME17XPjU4pgaPXEOkc_CroCj0U&expires=1852800615
 
-#EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/7200_deportivo-de-la-coruna.jpg" group-title="Khô Gà TV" , 09:00 21/12 ⚽ Dep. A Coruna vs Real Madrid (Khầy Lương Khô) [hls] 
+#EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/7200_deportivo-de-la-coruna.jpg" group-title="Khô Gà TV" , 🟢 09:00 21/12 ⚽ Dep. A Coruna vs Real Madrid (Khầy Lương Khô) [hls] 
 #EXTVLCOPT:http-referrer=https://khoga1.live/
 https://livecdn321.cdnfastter.xyz/live/live_f64016ed85/index.m3u8?token=2zFHBLZ7ZQ-fbhTLWfwNITX5zZlxj49JwHBeBRcyALM&expires=1852800615
 
@@ -37,7 +37,7 @@ https://livecdn321.cdnfastter.xyz/live/live_5e3f2549e4/index.m3u8?token=pCk_XLBJ
 #EXTVLCOPT:http-referrer=https://khoga1.live/
 https://livecdn321.cdnfastter.xyz/live/live_5e3f2549e4/index.m3u8?token=pCk_XLBJTDboKaC3LME17XPjU4pgaPXEOkc_CroCj0U&expires=1852800615
 
-#EXTINF:-1 tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130443_17f12eea.png" group-title="Chuối Chiên TV" , 15:00 21/12 ⚽ Macarthur FC vs Central Coast Mariners (Chuối Tây) [FHD] [hls] 
+#EXTINF:-1 tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130443_17f12eea.png" group-title="Chuối Chiên TV" , 15:00 21/12 ⚽ Macarthur FC vs Central Coast Mariners FC (Chuối Tây) [FHD] [hls] 
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 https://gckc0525.edgemaxcdn.org/live/chuoitayhd/playlist.m3u8
 
@@ -49,7 +49,7 @@ https://gckc0525.edgemaxcdn.org/live/chuoikemhd/playlist.m3u8
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 https://gckc0525.edgemaxcdn.org/live/chuoichaohd/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_132402_2fa85175.png" group-title="Chuối Chiên TV" , 18:00 21/12 ⚽ Hai Phong Fc vs Ho Chi Minh (Chuối Lửa) [FHD] [hls] 
+#EXTINF:-1 tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_132402_2fa85175.png" group-title="Chuối Chiên TV" , 18:00 21/12 ⚽ Hai Phong vs Ho Chi Minh (Chuối Lửa) [FHD] [hls] 
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 https://gckc0525.edgemaxcdn.org/live/chuoiluahd/playlist.m3u8
 
@@ -128,6 +128,9 @@ https://freem3u.xyz/static/no-signal/low.m3u8
 #EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/zkjAStEa-z5QECN77.png" group-title="Giờ Vàng TV" , 08:20 21/12 🏉 Detroit Lions vs Minnesota Vikings (riko) [hls]
 https://freem3u.xyz/static/no-signal/low.m3u8
 
+#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/fc-macarthur.png" group-title="Giờ Vàng TV" , 15:00 21/12 ⚽ Macarthur FC vs Central Coast Mariners FC (blv-ty) [hls]
+https://freem3u.xyz/static/no-signal/low.m3u8
+
  
  
 #EXTM3U
@@ -144,67 +147,77 @@ https://cdnflv.xbdbotv.live/live/MTk3MTM0Njc6azN5cDRjbXQzYnVyM3NmcGdwNXgxbmM3Omt
 #EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/atalanta-708" group-title="Bia Ôm TV" , 🟢 02:45 21/12 ⚽ Atalanta vs Napoli (Wasabi) [hls]
 https://cdnhls.xbdbotv.live/live/MTk3MTM0Njc6azN5cDRjbXQzYnVyM3NmcGdwNXgxbmM3OmtzMnlvbnZiMDJzb3Zodmg1NW1jaDd5Nw/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/deportivo-la-coruna-429" group-title="Bia Ôm TV" , 🟡 03:00 21/12 ⚽ Deportivo La Coruña vs Real Madrid (HÀU NƯỚNG) [flv]
+#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/deportivo-la-coruna-429" group-title="Bia Ôm TV" , 🟢 03:00 21/12 ⚽ Deportivo La Coruña vs Real Madrid (HÀU NƯỚNG) [flv]
 https://cdnflv.xbdbotv.live/live/MTk3MzI1Nzk6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOnF0encxZ2tnaWJuemY5MmMxY2Y3bHg3Yw.flv
 
-#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/deportivo-la-coruna-429" group-title="Bia Ôm TV" , 🟡 03:00 21/12 ⚽ Deportivo La Coruña vs Real Madrid (HÀU NƯỚNG) [hls]
+#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/deportivo-la-coruna-429" group-title="Bia Ôm TV" , 🟢 03:00 21/12 ⚽ Deportivo La Coruña vs Real Madrid (HÀU NƯỚNG) [hls]
 https://cdnhls.xbdbotv.live/live/MTk3MzI1Nzk6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOnF0encxZ2tnaWJuemY5MmMxY2Y3bHg3Yw/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/deportivo-la-coruna-429" group-title="Bia Ôm TV" , 🟡 03:00 21/12 ⚽ Deportivo La Coruña vs Real Madrid (TÔM CHIÊN) [flv]
+#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/deportivo-la-coruna-429" group-title="Bia Ôm TV" , 🟢 03:00 21/12 ⚽ Deportivo La Coruña vs Real Madrid (TÔM CHIÊN) [flv]
 https://cdnflv.xbdbotv.live/live/MTk3MzI1Nzk6dGljMHIwY2xmNjhsaWxyajl3eDMyeXd6Onpvc29qdW9ndDdwenVxZnE1ajQ5bXFuNA.flv
 
-#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/deportivo-la-coruna-429" group-title="Bia Ôm TV" , 🟡 03:00 21/12 ⚽ Deportivo La Coruña vs Real Madrid (TÔM CHIÊN) [hls]
+#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/deportivo-la-coruna-429" group-title="Bia Ôm TV" , 🟢 03:00 21/12 ⚽ Deportivo La Coruña vs Real Madrid (TÔM CHIÊN) [hls]
 https://cdnhls.xbdbotv.live/live/MTk3MzI1Nzk6dGljMHIwY2xmNjhsaWxyajl3eDMyeXd6Onpvc29qdW9ndDdwenVxZnE1ajQ5bXFuNA/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/deportivo-la-coruna-429" group-title="Bia Ôm TV" , 🟡 03:00 21/12 ⚽ Deportivo La Coruña vs Real Madrid (NEM NƯỚNG) [flv]
+#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/deportivo-la-coruna-429" group-title="Bia Ôm TV" , 🟢 03:00 21/12 ⚽ Deportivo La Coruña vs Real Madrid (NEM NƯỚNG) [flv]
 https://cdnflv.xbdbotv.live/live/MTk3MzI1Nzk6dWppY2ViaXFnN2Fmazdhendla3Q3azE3OnAyam5xeXdwanB2dXh4b3c5OTRzc2loeg.flv
 
-#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/deportivo-la-coruna-429" group-title="Bia Ôm TV" , 🟡 03:00 21/12 ⚽ Deportivo La Coruña vs Real Madrid (NEM NƯỚNG) [hls]
+#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/deportivo-la-coruna-429" group-title="Bia Ôm TV" , 🟢 03:00 21/12 ⚽ Deportivo La Coruña vs Real Madrid (NEM NƯỚNG) [hls]
 https://cdnhls.xbdbotv.live/live/MTk3MzI1Nzk6dWppY2ViaXFnN2Fmazdhendla3Q3azE3OnAyam5xeXdwanB2dXh4b3c5OTRzc2loeg/index.m3u8
 
  
  
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/gx7lm7phyw6m2wd/image/small" group-title="Xôi Lạc Z TV" , 🟢 02:45 21/12 ⚽ Atalanta vs Napoli (BRADY) 
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/kjw2r09hddyrz84/image/small" group-title="Xôi Lạc Z TV" , 🟢 03:00 21/12 ⚽ Dep. La Coruna vs Real Madrid CF (ROY) 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live2.pro2cdnlive.com/live/channel15.flv
+https://live2.pro2cdnlive.com/live/channel1.flv
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/gx7lm7phyw6m2wd/image/small" group-title="Xôi Lạc Z TV" , 🟢 02:45 21/12 ⚽ Atalanta vs Napoli (MIKE) 
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/kjw2r09hddyrz84/image/small" group-title="Xôi Lạc Z TV" , 🟢 03:00 21/12 ⚽ Dep. La Coruna vs Real Madrid CF (FELIX) 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live2686.quazrixlivedelivery.com/livecdn/channel-3.flv?auth_key=3000001797795331-0-0-e2137325226e5097ea4340d850c0349a
+https://live2686.quazrixlivedelivery.com/livecdn/channel-24.flv?auth_key=3000001797796237-0-0-634e9c9e27bdaa20f764b4827db2a403
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/gx7lm7phyw6m2wd/image/small" group-title="Xôi Lạc Z TV" , 🟢 02:45 21/12 ⚽ Atalanta vs Napoli (MIKE) 
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/kjw2r09hddyrz84/image/small" group-title="Xôi Lạc Z TV" , 🟢 03:00 21/12 ⚽ Dep. La Coruna vs Real Madrid CF (FELIX) 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live200.kravonstreamdelivery.com/live/channel3.flv
+https://live200.kravonstreamdelivery.com/live/channel24.flv
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/gx7lm7phyw6m2wd/image/small" group-title="Xôi Lạc Z TV" , 🟢 02:45 21/12 ⚽ Atalanta vs Napoli (FULL HD BRADY) 
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/kjw2r09hddyrz84/image/small" group-title="Xôi Lạc Z TV" , 🟢 03:00 21/12 ⚽ Dep. La Coruna vs Real Madrid CF (FULL HD ROY) 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live2686.quazrixlivedelivery.com/livecdn/channel-15.flv?auth_key=3000001797795357-0-0-934f2e109a4c8db021ce931b52327061
+https://live2686.quazrixlivedelivery.com/livecdn/channel-1.flv?auth_key=3000001797796263-0-0-ddd170136b9b58cb055c18998980175b
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/vl7oqdehz33r510/image/small" group-title="Xôi Lạc Z TV" , 🟢 00:30 21/12 ⚽ Getafe vs Levante (JOHAN) 
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/jednm9wh4jjryox/image/small" group-title="Xôi Lạc Z TV" , 🟢 03:00 21/12 ⚽ RC Lens vs Reipertswiller (MAX) 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live200.kravonstreamdelivery.com/live/channel12.flv
+https://live200.kravonstreamdelivery.com/live/channel6.flv
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/vl7oqdehz33r510/image/small" group-title="Xôi Lạc Z TV" , 🟢 00:30 21/12 ⚽ Getafe vs Levante (NEMO) 
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/jednm9wh4jjryox/image/small" group-title="Xôi Lạc Z TV" , 🟢 03:00 21/12 ⚽ RC Lens vs Reipertswiller (HD MAX) 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live2686.quazrixlivedelivery.com/livecdn/channel-17.flv?auth_key=3000001797795367-0-0-59398990908900294c46ba4c8558804d
+https://live2686.quazrixlivedelivery.com/livecdn/channel-6.flv?auth_key=3000001797796270-0-0-1fb9cd4d6b652c991c0306e6b94a0def
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/vl7oqdehz33r510/image/small" group-title="Xôi Lạc Z TV" , 🟢 00:30 21/12 ⚽ Getafe vs Levante (NEMO) 
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/d23xmvkhnv3qg8n/image/small" group-title="Xôi Lạc Z TV" , 🟢 03:00 21/12 ⚽ Castellon vs Granada (RIO) 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live1.quickscoreboardz.com/live/channel17.flv?wsSecret=4b1e3d747af7aee62bd4ad868cd24866&wsABSTime=1797838570
+https://live200.kravonstreamdelivery.com/live/channel16.flv
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/vl7oqdehz33r510/image/small" group-title="Xôi Lạc Z TV" , 🟢 00:30 21/12 ⚽ Getafe vs Levante (FULL HD JOHAN) 
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/d23xmvkhnv3qg8n/image/small" group-title="Xôi Lạc Z TV" , 🟢 03:00 21/12 ⚽ Castellon vs Granada (HD RIO) 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live2686.quazrixlivedelivery.com/livecdn/channel-12.flv?auth_key=3000001797795372-0-0-5b89b6e59fa9fa5a99343d67247ea618
+https://live2686.quazrixlivedelivery.com/livecdn/channel-16.flv?auth_key=3000001797796274-0-0-37a2629a71aeef541faa179a4fed29e9
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/l965mk8t98zm1ge/image/small" group-title="Xôi Lạc Z TV" , 🟢 03:00 21/12 🏀 Brooklyn Nets vs Washington Wizards (KOBE) 
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
+https://live200.kravonstreamdelivery.com/live/channel27.flv
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/l965mk8t98zm1ge/image/small" group-title="Xôi Lạc Z TV" , 🟢 03:00 21/12 🏀 Brooklyn Nets vs Washington Wizards (HD KOBE) 
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
+https://live2686.quazrixlivedelivery.com/livecdn/channel-27.flv?auth_key=3000001797796282-0-0-e9da5cba0fb1906c17f3aea0e39a5a2c
 
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/gpxwrxlhwkvryk0/image/small" group-title="Xôi Lạc Z TV" , 🟢 01:30 21/12 ⚽ FC Schalke 04 vs Borussia Mönchengladbach (FABIO) 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
@@ -214,7 +227,27 @@ https://live200.kravonstreamdelivery.com/live/channel2.flv
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/gpxwrxlhwkvryk0/image/small" group-title="Xôi Lạc Z TV" , 🟢 01:30 21/12 ⚽ FC Schalke 04 vs Borussia Mönchengladbach (HD FABIO) 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live2686.quazrixlivedelivery.com/livecdn/channel-2.flv?auth_key=3000001797795379-0-0-078da97b7131d2f1ebd17e7cea880e8f
+https://live2686.quazrixlivedelivery.com/livecdn/channel-2.flv?auth_key=3000001797796288-0-0-c3be06bbec9a6bc60b62a0f1c5ffa43b
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/gx7lm7phyw6m2wd/image/small" group-title="Xôi Lạc Z TV" , 🟢 02:45 21/12 ⚽ Atalanta vs Napoli (BRADY) 
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
+https://live200.kravonstreamdelivery.com/live/channel15.flv
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/gx7lm7phyw6m2wd/image/small" group-title="Xôi Lạc Z TV" , 🟢 02:45 21/12 ⚽ Atalanta vs Napoli (MIKE) 
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
+https://live2686.quazrixlivedelivery.com/livecdn/channel-3.flv?auth_key=3000001797796295-0-0-4689811e1caf6cba07a38ce2c2b8acc5
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/gx7lm7phyw6m2wd/image/small" group-title="Xôi Lạc Z TV" , 🟢 02:45 21/12 ⚽ Atalanta vs Napoli (MIKE) 
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
+https://live200.kravonstreamdelivery.com/live/channel3.flv
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/gx7lm7phyw6m2wd/image/small" group-title="Xôi Lạc Z TV" , 🟢 02:45 21/12 ⚽ Atalanta vs Napoli (FULL HD BRADY) 
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
+https://live2686.quazrixlivedelivery.com/livecdn/channel-15.flv?auth_key=3000001797796299-0-0-1da2aafa70d57cd3d6ab9d991f0c279c
 
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/p4jwq2gh2ovm0ve/image/small" group-title="Xôi Lạc Z TV" , 🟢 01:00 21/12 ⚽ CF Estrela Amadora SAD vs Maritimo (RAVEN) 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
@@ -224,7 +257,7 @@ https://live200.kravonstreamdelivery.com/live/channel21.flv
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/p4jwq2gh2ovm0ve/image/small" group-title="Xôi Lạc Z TV" , 🟢 01:00 21/12 ⚽ CF Estrela Amadora SAD vs Maritimo (HD RAVEN) 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live2686.quazrixlivedelivery.com/livecdn/channel-21.flv?auth_key=3000001797795382-0-0-53a1727de54eae452abe35e9d8dafd19
+https://live2686.quazrixlivedelivery.com/livecdn/channel-21.flv?auth_key=3000001797796304-0-0-b0777791324f6a92c8723b48116bb80e
 
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/gy0or5jhkloqwzv/image/small" group-title="Xôi Lạc Z TV" , 🟢 01:00 21/12 ⚽ Dinamo Bucuresti vs FC Rapid 1923 (BEE) 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
@@ -234,7 +267,7 @@ https://live200.kravonstreamdelivery.com/live/channel8.flv
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/gy0or5jhkloqwzv/image/small" group-title="Xôi Lạc Z TV" , 🟢 01:00 21/12 ⚽ Dinamo Bucuresti vs FC Rapid 1923 (HD BEE) 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live2686.quazrixlivedelivery.com/livecdn/channel-8.flv?auth_key=3000001797795387-0-0-b69a44d169c484616041c29803657367
+https://live2686.quazrixlivedelivery.com/livecdn/channel-8.flv?auth_key=3000001797796310-0-0-1b100d5ae87708bca6fdef8e8121df18
 
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/gy0or5jhk1pqwzv/image/small" group-title="Xôi Lạc Z TV" , 🟢 01:15 21/12 ⚽ KVC Westerlo vs KAA Gent (XMEN) 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
@@ -244,7 +277,7 @@ https://live200.kravonstreamdelivery.com/live/channel13.flv
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/gy0or5jhk1pqwzv/image/small" group-title="Xôi Lạc Z TV" , 🟢 01:15 21/12 ⚽ KVC Westerlo vs KAA Gent (HD XMEN) 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live2686.quazrixlivedelivery.com/livecdn/channel-13.flv?auth_key=3000001797795392-0-0-1c04ce8f8c84529c42c9fad224c85e6c
+https://live2686.quazrixlivedelivery.com/livecdn/channel-13.flv?auth_key=3000001797796316-0-0-9e3c7353f375fc64b321b6fd0fe381e6
 
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/p3glrw7h5klqdyj/image/small" group-title="Xôi Lạc Z TV" , 🟢 02:00 21/12 ⚽ PSV Eindhoven vs PEC Zwolle (ASTRA) 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
@@ -254,7 +287,7 @@ https://live200.kravonstreamdelivery.com/live/channel11.flv
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/p3glrw7h5klqdyj/image/small" group-title="Xôi Lạc Z TV" , 🟢 02:00 21/12 ⚽ PSV Eindhoven vs PEC Zwolle (HD ASTRA) 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live2686.quazrixlivedelivery.com/livecdn/channel-11.flv?auth_key=3000001797795398-0-0-2bfa73cc4266a5abaedbe525fff3bac2
+https://live2686.quazrixlivedelivery.com/livecdn/channel-11.flv?auth_key=3000001797796322-0-0-5bac14dc087a77c9f56f1171aae0af4b
 
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/lol/team/23xmvxjt3e43rg8/image/small" group-title="Xôi Lạc Z TV" , 🟢 23:00 20/12 🎮 BoostGate Esports vs FlameHard (MARTY) 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
@@ -264,7 +297,7 @@ https://live200.kravonstreamdelivery.com/live/channel30.flv
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/lol/team/23xmvxjt3e43rg8/image/small" group-title="Xôi Lạc Z TV" , 🟢 23:00 20/12 🎮 BoostGate Esports vs FlameHard (HD MARTY) 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live2686.quazrixlivedelivery.com/livecdn/channel-30.flv?auth_key=3000001797795405-0-0-c0e5427c91a3dbbef579f6a61b41b59c
+https://live2686.quazrixlivedelivery.com/livecdn/channel-30.flv?auth_key=3000001797796328-0-0-a4b13047b032ecdbf63a60c546e89a85
 
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/lol/team/dj2ryy6tkwoer1z/image/small" group-title="Xôi Lạc Z TV" , 🟢 02:00 21/12 🎮 Bubliki vs ⁠Francesinhas (MARTY) 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
@@ -274,57 +307,7 @@ https://live200.kravonstreamdelivery.com/live/channel30.flv
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/lol/team/dj2ryy6tkwoer1z/image/small" group-title="Xôi Lạc Z TV" , 🟢 02:00 21/12 🎮 Bubliki vs ⁠Francesinhas (HD MARTY) 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live2686.quazrixlivedelivery.com/livecdn/channel-30.flv?auth_key=3000001797795411-0-0-e6e8534186bc11ad29013900e7f5566f
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/kjw2r09hddyrz84/image/small" group-title="Xôi Lạc Z TV" , 🟡 03:00 21/12 ⚽ Dep La Coruna vs Real Madrid CF (ROY) 
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live200.kravonstreamdelivery.com/live/channel1.flv
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/kjw2r09hddyrz84/image/small" group-title="Xôi Lạc Z TV" , 🟡 03:00 21/12 ⚽ Dep La Coruna vs Real Madrid CF (FELIX) 
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live2686.quazrixlivedelivery.com/livecdn/channel-24.flv?auth_key=3000001797795418-0-0-f65b1ff8e3e73b318dcc5faae6ac0cf1
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/kjw2r09hddyrz84/image/small" group-title="Xôi Lạc Z TV" , 🟡 03:00 21/12 ⚽ Dep La Coruna vs Real Madrid CF (FELIX) 
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live200.kravonstreamdelivery.com/live/channel24.flv
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/kjw2r09hddyrz84/image/small" group-title="Xôi Lạc Z TV" , 🟡 03:00 21/12 ⚽ Dep La Coruna vs Real Madrid CF (FULL HD ROY) 
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live2686.quazrixlivedelivery.com/livecdn/channel-1.flv?auth_key=3000001797795423-0-0-611e9299d8673aa1fe8bd2d245fce332
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/jednm9wh4jjryox/image/small" group-title="Xôi Lạc Z TV" , 🟡 03:00 21/12 ⚽ RC Lens vs Reipertswiller (MAX) 
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live200.kravonstreamdelivery.com/live/channel6.flv
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/jednm9wh4jjryox/image/small" group-title="Xôi Lạc Z TV" , 🟡 03:00 21/12 ⚽ RC Lens vs Reipertswiller (HD MAX) 
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live2686.quazrixlivedelivery.com/livecdn/channel-6.flv?auth_key=3000001797795429-0-0-432bb2d2c4c3b4c12fbf9679d22519dd
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/d23xmvkhnv3qg8n/image/small" group-title="Xôi Lạc Z TV" , 🟡 03:00 21/12 ⚽ Castellon vs Granada (RIO) 
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live200.kravonstreamdelivery.com/live/channel16.flv
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/d23xmvkhnv3qg8n/image/small" group-title="Xôi Lạc Z TV" , 🟡 03:00 21/12 ⚽ Castellon vs Granada (HD RIO) 
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live2686.quazrixlivedelivery.com/livecdn/channel-16.flv?auth_key=3000001797795433-0-0-dd5a1c14999e43e7807b2e2f69b04f4a
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/l965mk8t98zm1ge/image/small" group-title="Xôi Lạc Z TV" , 🟡 03:00 21/12 🏀 Brooklyn Nets vs Washington Wizards (KOBE) 
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live200.kravonstreamdelivery.com/live/channel27.flv
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/l965mk8t98zm1ge/image/small" group-title="Xôi Lạc Z TV" , 🟡 03:00 21/12 🏀 Brooklyn Nets vs Washington Wizards (HD KOBE) 
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live2686.quazrixlivedelivery.com/livecdn/channel-27.flv?auth_key=3000001797795439-0-0-b0cef5cdb534436ac053d6a246ea4172
+https://live2686.quazrixlivedelivery.com/livecdn/channel-30.flv?auth_key=3000001797796334-0-0-3694ccc442c1547c3957bf3cea6f3b52
 
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/gx7lm7ph1nnm2wd/image/small" group-title="Xôi Lạc Z TV" , 🟡 03:30 21/12 ⚽ Santa Clara vs Vitoria Guimaraes (LOGAN) 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
@@ -334,7 +317,17 @@ https://live200.kravonstreamdelivery.com/live/channel23.flv
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/gx7lm7ph1nnm2wd/image/small" group-title="Xôi Lạc Z TV" , 🟡 03:30 21/12 ⚽ Santa Clara vs Vitoria Guimaraes (HD LOGAN) 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live2686.quazrixlivedelivery.com/livecdn/channel-23.flv?auth_key=3000001797795445-0-0-a3a24273c8ba53a5fd6b738971df6af4
+https://live2686.quazrixlivedelivery.com/livecdn/channel-23.flv?auth_key=3000001797796339-0-0-3bd3e994b5d564ec0e3a68099e19c816
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/2y8m4zh40zeql07/image/small" group-title="Xôi Lạc Z TV" , 05:00 21/12 ⚽ Boca vs Amigos de Tevez (POLO) 
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
+https://live200.kravonstreamdelivery.com/live/channel10.flv
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/2y8m4zh40zeql07/image/small" group-title="Xôi Lạc Z TV" , 05:00 21/12 ⚽ Boca vs Amigos de Tevez (HD POLO) 
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
+https://live2686.quazrixlivedelivery.com/livecdn/channel-10.flv?auth_key=3000001797796343-0-0-347168e9f85775f660e9e24883bd1deb
 
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/gx7lm73tdjlr2wd/image/small" group-title="Xôi Lạc Z TV" , 04:00 21/12 🏀 Memphis Grizzlies vs Phoenix Suns (TOMMY) 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
@@ -344,7 +337,7 @@ https://live200.kravonstreamdelivery.com/live/channel29.flv
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/gx7lm73tdjlr2wd/image/small" group-title="Xôi Lạc Z TV" , 04:00 21/12 🏀 Memphis Grizzlies vs Phoenix Suns (HD TOMMY) 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live2686.quazrixlivedelivery.com/livecdn/channel-29.flv?auth_key=3000001797795451-0-0-c302188fa01205824c8bb66214ee6218
+https://live2686.quazrixlivedelivery.com/livecdn/channel-29.flv?auth_key=3000001797796349-0-0-f51a218b3006dc8c11383670c6091bb7
 
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/8y39mp4t8dkmojx/image/small" group-title="Xôi Lạc Z TV" , 06:00 21/12 🏀 Miami Heat vs Sacramento Kings (KOBE) 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
@@ -354,7 +347,10 @@ https://live200.kravonstreamdelivery.com/live/channel27.flv
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/8y39mp4t8dkmojx/image/small" group-title="Xôi Lạc Z TV" , 06:00 21/12 🏀 Miami Heat vs Sacramento Kings (HD KOBE) 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live2686.quazrixlivedelivery.com/livecdn/channel-27.flv?auth_key=3000001797795457-0-0-a3a7c56e199574978b267aa6934882d4
+https://live2686.quazrixlivedelivery.com/livecdn/channel-27.flv?auth_key=3000001797796356-0-0-9525a28c153e2563392a0913bcb99168
+
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/90b7d421e20d46f5b1c9913504c67ed0.png" group-title="Gà Vàng 33 TV" , 🟢 03:00 21/12 ⚽ RC Deportivo vs Real Madrid (Gà Siêu Gáy) [hls]
+https://live2.zktsva.app/live/294335.m3u8
 
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/1fb162414c1d48018423ea8b749ac1b8.png" group-title="Gà Vàng 33 TV" , 🟢 02:45 21/12 ⚽ Atalanta vs Napoli (Gà Siêu Mõm) [hls]
 https://live2.zktsva.app/live/300523.m3u8
@@ -374,11 +370,14 @@ https://live2.zktsva.app/live/796315.flv
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/606eca9e363f1c1e62542f8b23fdc71a.png" group-title="Gà Vàng 33 TV" , 🟢 01:00 21/12 ⚽ CF Estrela Amadora SAD vs Maritimo (Gà Siêu Tồ) [hls]
 https://live2.zktsva.app/live/796315.m3u8
 
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/90b7d421e20d46f5b1c9913504c67ed0.png" group-title="Gà Vàng 33 TV" , 🟢 03:00 21/12 ⚽ RC Deportivo vs Real Madrid (Gà Siêu Gáy) [hls]
-https://live2.zktsva.app/live/294335.m3u8
-
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/314911335094cf9787d5791c85fdf676.png" group-title="Gà Vàng 33 TV" , 07:00 21/12 ⚽ CSD Municipal vs Xelaju MC (Gà Siêu Son) [hls]
 https://live2.zktsva.app/live/306290.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/cfa3dbe7828b0928285c243375cbae24.png" group-title="Gà Vàng 33 TV" , 15:00 21/12 ⚽ Macarthur FC vs Central Coast Mariners FC (Gà Siêu Kiêu) [flv]
+https://live2.zktsva.app/live/741294.flv
+
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/cfa3dbe7828b0928285c243375cbae24.png" group-title="Gà Vàng 33 TV" , 15:00 21/12 ⚽ Macarthur FC vs Central Coast Mariners FC (Gà Siêu Kiêu) [hls]
+https://live2.zktsva.app/live/741294.m3u8
 
  
  
@@ -388,7 +387,7 @@ https://live2.zktsva.app/live/306290.m3u8
 #EXTVLCOPT:http-referrer=https://sk.mediastation.live/
 https://wtyi0525.edgemaxcdn.org/live/x83-hd-1111/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/IBjP8VR0-Qk9roWnB.png" group-title="Sao Kê TV" , 15:00 21/12 ⚽ Macarthur FC vs Central Coast Mariners (Tít) [hls]
+#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/IBjP8VR0-Qk9roWnB.png" group-title="Sao Kê TV" , 15:00 21/12 ⚽ Macarthur FC vs Central Coast Mariners FC (Tít) [hls]
 #EXTVLCOPT:http-referrer=https://sk.mediastation.live/
 https://wtyi0525.edgemaxcdn.org/live/x2-hd-1111/playlist.m3u8
 
@@ -400,7 +399,7 @@ https://wtyi0525.edgemaxcdn.org/live/x3-hd-1111/playlist.m3u8
 #EXTVLCOPT:http-referrer=https://sk.mediastation.live/
 https://wtyi0525.edgemaxcdn.org/live/x31-hd-1111/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/2ZaqGCiT-K8WM297g.png" group-title="Sao Kê TV" , 18:00 21/12 ⚽ Hai Phong Fc vs Ho Chi Minh (Nếp Cẩm) [hls]
+#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/2ZaqGCiT-K8WM297g.png" group-title="Sao Kê TV" , 18:00 21/12 ⚽ Hai Phong vs Ho Chi Minh (Nếp Cẩm) [hls]
 #EXTVLCOPT:http-referrer=https://sk.mediastation.live/
 https://wtyi0525.edgemaxcdn.org/live/x4-hd-1111/playlist.m3u8
 
@@ -436,10 +435,6 @@ https://wtyi0525.edgemaxcdn.org/live/x00-hd-1111/playlist.m3u8
 #EXTVLCOPT:http-referrer=https://sk.mediastation.live/
 https://wtyi0525.edgemaxcdn.org/live/x83-hd-1111/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://global-cdn.cdnx.tech/football/team/acc42732b97d91016e37952666003417.png" group-title="Vua Sân Cỏ TV" , 🟢 22:45 20/12 ⚽ Go Ahead Eagles vs AFC Ajax (Huyền Diệp) 
-#EXTVLCOPT:http-referrer=https://vsc365.com/
-https://cdn-global.ebaclofen.org/vsc/vsc-thai-tu-lion/index.m3u8
-
 #EXTINF:-1 tvg-logo="https://global-cdn.cdnx.tech/football/team/83ba0474d144e49f060789cfa904e226.png" group-title="Vua Sân Cỏ TV" , 🟢 23:00 20/12 ⚽ Besiktas JK vs Caykur Rizespor (Tào Duệ) 
 #EXTVLCOPT:http-referrer=https://vsc365.com/
 https://cdn-global.ebaclofen.org/vsc/vsc-te-tuong-alien/index.m3u8
@@ -471,6 +466,10 @@ https://cdn1-global.ebaclofen.org/live/pro6/index.m3u8
 #EXTINF:-1 tvg-logo="https://global-cdn.cdnx.tech/football/team/43a877bf7a6f4c109f0affbf45d5f19c.png" group-title="Vua Sân Cỏ TV" , 🟢 02:45 21/12 ⚽ Atalanta vs Napoli (Lê Lợi) 
 #EXTVLCOPT:http-referrer=https://vsc365.com/
 https://cdn-global.ebaclofen.org/vsc/vsc-thai-tu-lion/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://global-cdn.cdnx.tech/football/team/d7f9ac6cceee4a1d472eea59be7f8581.png" group-title="Vua Sân Cỏ TV" , 🟢 03:00 21/12 ⚽ RC Deportivo vs Real Madrid (Tào Duệ) 
+#EXTVLCOPT:http-referrer=https://vsc365.com/
+https://cdn1-global.ebaclofen.org/live/pro3/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://global-cdn.cdnx.tech/football/team/643ef4101b017dc1495dbd9e9d5cce28.png" group-title="Vua Sân Cỏ TV" , 🟢 00:00 20/12 ⚽ AC Milan vs Como (Trần Cảnh) 
 #EXTVLCOPT:http-referrer=https://vsc365.com/
@@ -568,9 +567,9 @@ https://cdn-global.ebaclofen.org/vsc/jonhny6/index.m3u8
 #EXTVLCOPT:http-referrer=https://vsc365.com/
 https://cdn1-global.ebaclofen.org/live/pro4/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://global-cdn.cdnx.tech/football/team/d7f9ac6cceee4a1d472eea59be7f8581.png" group-title="Vua Sân Cỏ TV" , 🟡 03:00 21/12 ⚽ RC Deportivo vs Real Madrid (Tào Duệ) 
+#EXTINF:-1 tvg-logo="https://global-cdn.cdnx.tech/football/team/acc42732b97d91016e37952666003417.png" group-title="Vua Sân Cỏ TV" , 🟢 22:45 20/12 ⚽ Go Ahead Eagles vs AFC Ajax (Huyền Diệp) 
 #EXTVLCOPT:http-referrer=https://vsc365.com/
-https://cdn1-global.ebaclofen.org/live/pro3/index.m3u8
+https://cdn-global.ebaclofen.org/vsc/vsc-thai-tu-lion/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://global-cdn.cdnx.tech/football/team/46a4867487152e47c4dc61984d0c58aa.png" group-title="Vua Sân Cỏ TV" , 18:00 21/12 ⚽ SHB Da Nang vs Cong An Ha Noi FC (Lê Lợi) 
 #EXTVLCOPT:http-referrer=https://vsc365.com/
@@ -624,7 +623,7 @@ https://cdn1-global.ebaclofen.org/live/pro6/index.m3u8
 #EXTVLCOPT:http-referrer=https://vsc365.com/
 https://cdn-global.ebaclofen.org/vsc/vsc-thai-tu-lion/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://global-cdn.cdnx.tech/football/team/d7f9ac6cceee4a1d472eea59be7f8581.png" group-title="Vua Sân Cỏ TV" , 🟡 03:00 21/12 ⚽ RC Deportivo vs Real Madrid (Tào Duệ) 
+#EXTINF:-1 tvg-logo="https://global-cdn.cdnx.tech/football/team/d7f9ac6cceee4a1d472eea59be7f8581.png" group-title="Vua Sân Cỏ TV" , 🟢 03:00 21/12 ⚽ RC Deportivo vs Real Madrid (Tào Duệ) 
 #EXTVLCOPT:http-referrer=https://vsc365.com/
 https://cdn1-global.ebaclofen.org/live/pro3/index.m3u8
 
@@ -664,6 +663,30 @@ https://wncdnhls-global.losartang.org/live/vsc-channel-18.m3u8
  
 #EXTM3U
 
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/e28443c9a1a5b87394ed79c3690ebbd7.png!w80" group-title="Cola TV" , 🟢 03:00 21/12 ⚽ Dep. La Coruna vs Real Madrid CF (BLV REVIVE) [flv]
+https://live05.wecile.app/live/33982309.flv
+
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/e28443c9a1a5b87394ed79c3690ebbd7.png!w80" group-title="Cola TV" , 🟢 03:00 21/12 ⚽ Dep. La Coruna vs Real Madrid CF (BLV REVIVE) [hls]
+https://live05.wecile.app/live/33982309.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/e28443c9a1a5b87394ed79c3690ebbd7.png!w80" group-title="Cola TV" , 🟢 03:00 21/12 ⚽ Dep. La Coruna vs Real Madrid CF (BLV REVIVE) [hls 2]
+https://live05.yefpwmc.app/live/33982309_tsc.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/e28443c9a1a5b87394ed79c3690ebbd7.png!w80" group-title="Cola TV" , 🟢 03:00 21/12 ⚽ Dep. La Coruna vs Real Madrid CF (BLV C2) [flv]
+https://live05.wecile.app/live/08552895.flv
+
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/e28443c9a1a5b87394ed79c3690ebbd7.png!w80" group-title="Cola TV" , 🟢 03:00 21/12 ⚽ Dep. La Coruna vs Real Madrid CF (BLV C2) [hls]
+https://live05.wecile.app/live/08552895.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/e28443c9a1a5b87394ed79c3690ebbd7.png!w80" group-title="Cola TV" , 🟢 03:00 21/12 ⚽ Dep. La Coruna vs Real Madrid CF (BLV C2) [hls 2]
+https://live05.yefpwmc.app/live/08552895_tsc.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/45c9647899b8bf2fb6f988c6c33b964c.png!w80" group-title="Cola TV" , 🟢 02:45 21/12 ⚽ Atalanta vs Napoli (BLV HỔ VẰN) [hls]
+https://live05.wecile.app/live/07428422.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/45c9647899b8bf2fb6f988c6c33b964c.png!w80" group-title="Cola TV" , 🟢 02:45 21/12 ⚽ Atalanta vs Napoli (BLV HỔ VẰN) [hls 2]
+https://live05.yefpwmc.app/live/07428422_tsc.m3u8
+
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/4533ab7ef9ad5e53c981f7ea7bea7033.png!w80" group-title="Cola TV" , 🟢 01:30 21/12 ⚽ FC Schalke 04 vs Borussia Mönchengladbach (BLV  KHÔNG ĐỘ) [flv]
 https://live05.wecile.app/live/41943555.flv
 
@@ -672,12 +695,6 @@ https://live05.wecile.app/live/41943555.m3u8
 
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/4533ab7ef9ad5e53c981f7ea7bea7033.png!w80" group-title="Cola TV" , 🟢 01:30 21/12 ⚽ FC Schalke 04 vs Borussia Mönchengladbach (BLV  KHÔNG ĐỘ) [hls 2]
 https://live05.yefpwmc.app/live/41943555_tsc.m3u8
-
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/45c9647899b8bf2fb6f988c6c33b964c.png!w80" group-title="Cola TV" , 🟢 02:45 21/12 ⚽ Atalanta vs Napoli (BLV HỔ VẰN) [hls]
-https://live05.wecile.app/live/07428422.m3u8
-
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/45c9647899b8bf2fb6f988c6c33b964c.png!w80" group-title="Cola TV" , 🟢 02:45 21/12 ⚽ Atalanta vs Napoli (BLV HỔ VẰN) [hls 2]
-https://live05.yefpwmc.app/live/07428422_tsc.m3u8
 
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/606eca9e363f1c1e62542f8b23fdc71a.png!w80" group-title="Cola TV" , 🟢 01:00 21/12 ⚽ CF Estrela Amadora SAD vs Maritimo (BLV BÍ ĐAO) [hls]
 https://live05.wecile.app/live/99121525.m3u8
@@ -696,24 +713,6 @@ https://live05.wecile.app/live/14707124.m3u8
 
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/cad5af4d1ff0e6f3119af3d273d95d31.png!w80" group-title="Cola TV" , 🟢 02:00 21/12 ⚽ PSV Eindhoven vs PEC Zwolle (BLV STING) [hls 2]
 https://live05.yefpwmc.app/live/14707124_tsc.m3u8
-
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/e28443c9a1a5b87394ed79c3690ebbd7.png!w80" group-title="Cola TV" , 🟢 03:00 21/12 ⚽ Dep La Coruna vs Real Madrid CF (BLV REVIVE) [flv]
-https://live05.wecile.app/live/33982309.flv
-
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/e28443c9a1a5b87394ed79c3690ebbd7.png!w80" group-title="Cola TV" , 🟢 03:00 21/12 ⚽ Dep La Coruna vs Real Madrid CF (BLV REVIVE) [hls]
-https://live05.wecile.app/live/33982309.m3u8
-
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/e28443c9a1a5b87394ed79c3690ebbd7.png!w80" group-title="Cola TV" , 🟢 03:00 21/12 ⚽ Dep La Coruna vs Real Madrid CF (BLV REVIVE) [hls 2]
-https://live05.yefpwmc.app/live/33982309_tsc.m3u8
-
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/e28443c9a1a5b87394ed79c3690ebbd7.png!w80" group-title="Cola TV" , 🟢 03:00 21/12 ⚽ Dep La Coruna vs Real Madrid CF (BLV C2) [flv]
-https://live05.wecile.app/live/08552895.flv
-
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/e28443c9a1a5b87394ed79c3690ebbd7.png!w80" group-title="Cola TV" , 🟢 03:00 21/12 ⚽ Dep La Coruna vs Real Madrid CF (BLV C2) [hls]
-https://live05.wecile.app/live/08552895.m3u8
-
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/e28443c9a1a5b87394ed79c3690ebbd7.png!w80" group-title="Cola TV" , 🟢 03:00 21/12 ⚽ Dep La Coruna vs Real Madrid CF (BLV C2) [hls 2]
-https://live05.yefpwmc.app/live/08552895_tsc.m3u8
 
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/b8c5038ebb0e21b09a72008b7cb6219f.png!w80" group-title="Cola TV" , 🟢 03:00 21/12 ⚽ RC Lens vs Reipertswiller (BLV WARRIOR) [hls]
 https://live05.wecile.app/live/97885009.m3u8
@@ -802,39 +801,24 @@ https://live05.wecile.app/live/19919577.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/basketball/team/848b21021b2a1db7bde95ea52a1e021b.png!w80" group-title="Cola TV" , 10:00 21/12 🏀 Los Angeles Clippers vs Indiana Pacers (BLV POCARI) [hls 2]
 https://live05.yefpwmc.app/live/19919577_tsc.m3u8
 
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/d7c8728e57f2aec43b46422d3d37ab9e.png!w80" group-title="Cola TV" , 15:00 21/12 ⚽ CLB Macarthur vs CLB Central Coast (BLV GIÀ LÀNG) [flv]
+https://live05.wecile.app/live/14830711.flv
+
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/d7c8728e57f2aec43b46422d3d37ab9e.png!w80" group-title="Cola TV" , 15:00 21/12 ⚽ CLB Macarthur vs CLB Central Coast (BLV GIÀ LÀNG) [hls]
+https://live05.wecile.app/live/14830711.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/d7c8728e57f2aec43b46422d3d37ab9e.png!w80" group-title="Cola TV" , 15:00 21/12 ⚽ CLB Macarthur vs CLB Central Coast (BLV GIÀ LÀNG) [hls 2]
+https://live05.yefpwmc.app/live/14830711_tsc.m3u8
+
  
  
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://sta.vnres.co/file/common/20261217/6964cd19e68a22b76181a4338b335c3b.png" group-title="Sút Bóng TV" , 🟡 03:00 21/12 ⚽ RC Deportivo vs Real Madrid (BLV LONG)
-#EXTVLCOPT:http-referrer=https://sutbong-tv.net/
-https://freem3u.xyz/static/no-signal/low.m3u8
-
-#EXTINF:-1 tvg-logo="https://sta.vnres.co/file/common/20261217/6964cd19e68a22b76181a4338b335c3b.png" group-title="Sút Bóng TV" , 🟡 03:00 21/12 ⚽ RC Deportivo vs Real Madrid (A BỆU)
-#EXTVLCOPT:http-referrer=https://sutbong-tv.net/
-https://freem3u.xyz/static/no-signal/low.m3u8
-
-#EXTINF:-1 tvg-logo="https://sta.vnres.co/file/common/20261217/6964cd19e68a22b76181a4338b335c3b.png" group-title="Sút Bóng TV" , 🟡 03:00 21/12 ⚽ RC Deportivo vs Real Madrid (NGƯỜI CÁ)
-#EXTVLCOPT:http-referrer=https://sutbong-tv.net/
-https://freem3u.xyz/static/no-signal/low.m3u8
-
-#EXTINF:-1 tvg-logo="https://sta.vnres.co/file/common/20261217/6964cd19e68a22b76181a4338b335c3b.png" group-title="Sút Bóng TV" , 🟡 03:00 21/12 ⚽ RC Deportivo vs Real Madrid (SAO LA)
-#EXTVLCOPT:http-referrer=https://sutbong-tv.net/
-https://freem3u.xyz/static/no-signal/low.m3u8
-
-#EXTINF:-1 tvg-logo="https://sta.vnres.co/file/common/20261217/6964cd19e68a22b76181a4338b335c3b.png" group-title="Sút Bóng TV" , 🟡 03:00 21/12 ⚽ RC Deportivo vs Real Madrid (BLV MESSI)
-#EXTVLCOPT:http-referrer=https://sutbong-tv.net/
-https://freem3u.xyz/static/no-signal/low.m3u8
-
-#EXTINF:-1 tvg-logo="https://sta.vnres.co/file/common/20261217/6964cd19e68a22b76181a4338b335c3b.png" group-title="Sút Bóng TV" , 🟡 03:00 21/12 ⚽ RC Deportivo vs Real Madrid (CURRY)
+#EXTINF:-1 tvg-logo="https://sta.vnres.co/file/common/20261217/81c1394038a3bd7ed98e410b0a6e7744.png" group-title="Sút Bóng TV" , 🟡 03:30 21/12 ⚽ Santa Clara vs Vitoria Guimaraes (ĐỖ TÚ TÀI)
 #EXTVLCOPT:http-referrer=https://sutbong-tv.net/
 https://freem3u.xyz/static/no-signal/low.m3u8
 
 #EXTINF:-1 tvg-logo="https://sta.vnres.co/file/common/20261217/81c1394038a3bd7ed98e410b0a6e7744.png" group-title="Sút Bóng TV" , 🟡 03:30 21/12 ⚽ Santa Clara vs Vitoria Guimaraes (5 LỬA)
-#EXTVLCOPT:http-referrer=https://sutbong-tv.net/
-https://freem3u.xyz/static/no-signal/low.m3u8
-
-#EXTINF:-1 tvg-logo="https://sta.vnres.co/file/common/20261217/81c1394038a3bd7ed98e410b0a6e7744.png" group-title="Sút Bóng TV" , 🟡 03:30 21/12 ⚽ Santa Clara vs Vitoria Guimaraes (ĐỖ TÚ TÀI)
 #EXTVLCOPT:http-referrer=https://sutbong-tv.net/
 https://freem3u.xyz/static/no-signal/low.m3u8
 
@@ -850,15 +834,11 @@ https://freem3u.xyz/static/no-signal/low.m3u8
 #EXTVLCOPT:http-referrer=https://sutbong-tv.net/
 https://freem3u.xyz/static/no-signal/low.m3u8
 
-#EXTINF:-1 tvg-logo="https://sta.vnres.co/file/common/20261217/3a185c9d18b9522bbb7a0a5dea604672.png" group-title="Sút Bóng TV" , 07:00 21/12 ⚽ CSD Municipal vs Xelaju MC (BLV CÁO)
-#EXTVLCOPT:http-referrer=https://sutbong-tv.net/
-https://freem3u.xyz/static/no-signal/low.m3u8
-
 #EXTINF:-1 tvg-logo="https://sta.vnres.co/file/common/20261217/3a185c9d18b9522bbb7a0a5dea604672.png" group-title="Sút Bóng TV" , 07:00 21/12 ⚽ CSD Municipal vs Xelaju MC (LAVIE)
 #EXTVLCOPT:http-referrer=https://sutbong-tv.net/
 https://freem3u.xyz/static/no-signal/low.m3u8
 
-#EXTINF:-1 tvg-logo="https://sta.vnres.co/file/common/20261217/3a185c9d18b9522bbb7a0a5dea604672.png" group-title="Sút Bóng TV" , 07:00 21/12 ⚽ CSD Municipal vs Xelaju MC (TẠ BIÊN GIỚI)
+#EXTINF:-1 tvg-logo="https://sta.vnres.co/file/common/20261217/3a185c9d18b9522bbb7a0a5dea604672.png" group-title="Sút Bóng TV" , 07:00 21/12 ⚽ CSD Municipal vs Xelaju MC (SẾU ĐẦU ĐỎ)
 #EXTVLCOPT:http-referrer=https://sutbong-tv.net/
 https://freem3u.xyz/static/no-signal/low.m3u8
 
@@ -870,7 +850,11 @@ https://freem3u.xyz/static/no-signal/low.m3u8
 #EXTVLCOPT:http-referrer=https://sutbong-tv.net/
 https://freem3u.xyz/static/no-signal/low.m3u8
 
-#EXTINF:-1 tvg-logo="https://sta.vnres.co/file/common/20261217/3a185c9d18b9522bbb7a0a5dea604672.png" group-title="Sút Bóng TV" , 07:00 21/12 ⚽ CSD Municipal vs Xelaju MC (SẾU ĐẦU ĐỎ)
+#EXTINF:-1 tvg-logo="https://sta.vnres.co/file/common/20261217/3a185c9d18b9522bbb7a0a5dea604672.png" group-title="Sút Bóng TV" , 07:00 21/12 ⚽ CSD Municipal vs Xelaju MC (BLV CÁO)
+#EXTVLCOPT:http-referrer=https://sutbong-tv.net/
+https://freem3u.xyz/static/no-signal/low.m3u8
+
+#EXTINF:-1 tvg-logo="https://sta.vnres.co/file/common/20261217/3a185c9d18b9522bbb7a0a5dea604672.png" group-title="Sút Bóng TV" , 07:00 21/12 ⚽ CSD Municipal vs Xelaju MC (TẠ BIÊN GIỚI)
 #EXTVLCOPT:http-referrer=https://sutbong-tv.net/
 https://freem3u.xyz/static/no-signal/low.m3u8
 
@@ -878,19 +862,15 @@ https://freem3u.xyz/static/no-signal/low.m3u8
 #EXTVLCOPT:http-referrer=https://sutbong-tv.net/
 https://freem3u.xyz/static/no-signal/low.m3u8
 
-#EXTINF:-1 tvg-logo="https://sta.vnres.co/file/common/20261219/5de1689de655469ff25e7e024ef24d77.png" group-title="Sút Bóng TV" , 08:00 21/12 🏀 Milwaukee Bucks vs Golden State Warriors (A CHÈ)
-#EXTVLCOPT:http-referrer=https://sutbong-tv.net/
-https://freem3u.xyz/static/no-signal/low.m3u8
-
 #EXTINF:-1 tvg-logo="https://sta.vnres.co/file/common/20261219/5de1689de655469ff25e7e024ef24d77.png" group-title="Sút Bóng TV" , 08:00 21/12 🏀 Milwaukee Bucks vs Golden State Warriors (BRIAN)
 #EXTVLCOPT:http-referrer=https://sutbong-tv.net/
 https://freem3u.xyz/static/no-signal/low.m3u8
 
-#EXTINF:-1 tvg-logo="https://sta.vnres.co/file/common/20261219/46f5f04eec79cd5099e20aa9de350c2f.png" group-title="Sút Bóng TV" , 08:00 21/12 🏀 Boston Celtics vs Detroit Pistons (BLV HENRY)
+#EXTINF:-1 tvg-logo="https://sta.vnres.co/file/common/20261219/5de1689de655469ff25e7e024ef24d77.png" group-title="Sút Bóng TV" , 08:00 21/12 🏀 Milwaukee Bucks vs Golden State Warriors (A CHÈ)
 #EXTVLCOPT:http-referrer=https://sutbong-tv.net/
 https://freem3u.xyz/static/no-signal/low.m3u8
 
-#EXTINF:-1 tvg-logo="https://sta.vnres.co/file/common/20261219/df4d10f9cd3d40dcef2501f2a2037493.png" group-title="Sút Bóng TV" , 10:00 21/12 🏀 Los Angeles Clippers vs Indiana Pacers (BRIAN)
+#EXTINF:-1 tvg-logo="https://sta.vnres.co/file/common/20261219/46f5f04eec79cd5099e20aa9de350c2f.png" group-title="Sút Bóng TV" , 08:00 21/12 🏀 Boston Celtics vs Detroit Pistons (BLV HENRY)
 #EXTVLCOPT:http-referrer=https://sutbong-tv.net/
 https://freem3u.xyz/static/no-signal/low.m3u8
 
@@ -903,6 +883,42 @@ https://freem3u.xyz/static/no-signal/low.m3u8
 https://freem3u.xyz/static/no-signal/low.m3u8
 
 #EXTINF:-1 tvg-logo="https://sta.vnres.co/file/common/20261219/df4d10f9cd3d40dcef2501f2a2037493.png" group-title="Sút Bóng TV" , 10:00 21/12 🏀 Los Angeles Clippers vs Indiana Pacers (CHAN SENA)
+#EXTVLCOPT:http-referrer=https://sutbong-tv.net/
+https://freem3u.xyz/static/no-signal/low.m3u8
+
+#EXTINF:-1 tvg-logo="https://sta.vnres.co/file/common/20261219/df4d10f9cd3d40dcef2501f2a2037493.png" group-title="Sút Bóng TV" , 10:00 21/12 🏀 Los Angeles Clippers vs Indiana Pacers (BRIAN)
+#EXTVLCOPT:http-referrer=https://sutbong-tv.net/
+https://freem3u.xyz/static/no-signal/low.m3u8
+
+#EXTINF:-1 tvg-logo="https://sta.vnres.co/file/common/20261217/64d05c4eeab687d7359f435cb5b9cb26.png" group-title="Sút Bóng TV" , 15:00 21/12 ⚽ Macarthur FC vs Central Coast Mariners FC (BLV TAP)
+#EXTVLCOPT:http-referrer=https://sutbong-tv.net/
+https://freem3u.xyz/static/no-signal/low.m3u8
+
+#EXTINF:-1 tvg-logo="https://sta.vnres.co/file/common/20261217/64d05c4eeab687d7359f435cb5b9cb26.png" group-title="Sút Bóng TV" , 15:00 21/12 ⚽ Macarthur FC vs Central Coast Mariners FC (BLV CUỘI)
+#EXTVLCOPT:http-referrer=https://sutbong-tv.net/
+https://freem3u.xyz/static/no-signal/low.m3u8
+
+#EXTINF:-1 tvg-logo="https://sta.vnres.co/file/common/20261217/64d05c4eeab687d7359f435cb5b9cb26.png" group-title="Sút Bóng TV" , 15:00 21/12 ⚽ Macarthur FC vs Central Coast Mariners FC (RICKHANTER)
+#EXTVLCOPT:http-referrer=https://sutbong-tv.net/
+https://freem3u.xyz/static/no-signal/low.m3u8
+
+#EXTINF:-1 tvg-logo="https://sta.vnres.co/file/common/20261217/64d05c4eeab687d7359f435cb5b9cb26.png" group-title="Sút Bóng TV" , 15:00 21/12 ⚽ Macarthur FC vs Central Coast Mariners FC (TẠ BIÊN GIỚI)
+#EXTVLCOPT:http-referrer=https://sutbong-tv.net/
+https://freem3u.xyz/static/no-signal/low.m3u8
+
+#EXTINF:-1 tvg-logo="https://sta.vnres.co/file/common/20261217/64d05c4eeab687d7359f435cb5b9cb26.png" group-title="Sút Bóng TV" , 15:00 21/12 ⚽ Macarthur FC vs Central Coast Mariners FC (BLV Củ Cải)
+#EXTVLCOPT:http-referrer=https://sutbong-tv.net/
+https://freem3u.xyz/static/no-signal/low.m3u8
+
+#EXTINF:-1 tvg-logo="https://sta.vnres.co/file/common/20261217/64d05c4eeab687d7359f435cb5b9cb26.png" group-title="Sút Bóng TV" , 15:00 21/12 ⚽ Macarthur FC vs Central Coast Mariners FC (ĐAN HÓI)
+#EXTVLCOPT:http-referrer=https://sutbong-tv.net/
+https://freem3u.xyz/static/no-signal/low.m3u8
+
+#EXTINF:-1 tvg-logo="https://sta.vnres.co/file/common/20261219/9b62026afa011ead2acc9368c2853121.png" group-title="Sút Bóng TV" , 15:00 21/12 🏀 Southside W vs Geelong Venom W (HUNTER)
+#EXTVLCOPT:http-referrer=https://sutbong-tv.net/
+https://freem3u.xyz/static/no-signal/low.m3u8
+
+#EXTINF:-1 tvg-logo="https://sta.vnres.co/file/common/20261219/9b62026afa011ead2acc9368c2853121.png" group-title="Sút Bóng TV" , 15:00 21/12 🏀 Southside W vs Geelong Venom W (ZERO)
 #EXTVLCOPT:http-referrer=https://sutbong-tv.net/
 https://freem3u.xyz/static/no-signal/low.m3u8
 
@@ -922,7 +938,7 @@ https://pull.digitalcdn.net/live/43ac6b40fbf641e4b3d5f25948e2c2e5/index.m3u8
 #EXTVLCOPT:http-referrer=https://phalang.live/
 https://pull.digitalcdn.net/live/d8a968fbf04a493b9a74f133bd001b87/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/kjw2r09hddyrz84/image/small" group-title="Phá Làng TV" , 🟢 03:00 21/12 ⚽ Dep La Coruna vs Real Madrid CF (LÝ LA LÀNG) [geo] 
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/kjw2r09hddyrz84/image/small" group-title="Phá Làng TV" , 🟢 03:00 21/12 ⚽ Dep. La Coruna vs Real Madrid CF (LÝ LA LÀNG) [geo] 
 #EXTVLCOPT:http-referrer=https://phalang.live/
 https://pull.digitalcdn.net/live/861431745b404accb2376056ca1ebbb3/index.m3u8
 
@@ -946,7 +962,7 @@ https://pull.digitalcdn.net/live/7c1d715abc46474d9d8380e1e7db56c0/index.m3u8
 #EXTVLCOPT:http-referrer=https://phalang.live/
 https://pull.digitalcdn.net/live/10d8ed7157f14970a0a4c7e7e5f2db8e/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/dn1m1gh4n15moep/image/small" group-title="Phá Làng TV" , 18:00 21/12 ⚽ Hai Phong Fc vs Ho Chi Minh (LÝ LẾU LỀU) [geo] 
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/dn1m1gh4n15moep/image/small" group-title="Phá Làng TV" , 18:00 21/12 ⚽ Hai Phong vs Ho Chi Minh (LÝ LẾU LỀU) [geo] 
 #EXTVLCOPT:http-referrer=https://phalang.live/
 https://pull.digitalcdn.net/live/bdc90e45748a49d5b49a422418601b52/index.m3u8
 
@@ -972,33 +988,29 @@ https://pull.digitalcdn.net/live/c99db64be3ef43dca805f0a542a7d610/index.m3u8
 
  
 #EXTINF:-1 group-title="🔥 Hot",01:30 21/12 ⚽ FC Schalke 04 vs Borussia Mönchengladbach
-https://v1.livestreambong.tv/7f05124c47de49ab57c1b015daa638c2fc2f345c/9cc3be9eb799d5ad05419213892eda15/1797839130/live/_definst_//playlist.m3u8
+https://v1.livestreambong.tv/6153d0b20782322f765b7a3e196e256e5d56bd9a/9cc3be9eb799d5ad05419213892eda15/1797840006/live/_definst_//playlist.m3u8
 #EXTINF:-1 group-title="🔥 Hot",01:30 21/12 ⚽ FC Schalke 04 vs Borussia Mönchengladbach
-https://v1.livestreambong.tv/d9152a5e6f85fa4c1f8a424a5dd37ebb87179742/9cc3be9eb799d5ad05419213892eda15/1797839135/live/_definst_//playlist.m3u8
+https://v1.livestreambong.tv/3740f2d5f65d23dac88f5f12829b713c4e593370/9cc3be9eb799d5ad05419213892eda15/1797840011/live/_definst_//playlist.m3u8
 #EXTINF:-1 group-title="Xoilac365",01:30 21/12 ⚽ FC Schalke 04 vs Borussia Mönchengladbach
-https://v1.livestreambong.tv/7f05124c47de49ab57c1b015daa638c2fc2f345c/9cc3be9eb799d5ad05419213892eda15/1797839130/live/_definst_//playlist.m3u8
-#EXTINF:-1 group-title="Xoilac365",05:00 21/12 ⚽ Boca vs Amigos De Tevez
-https://v1.livestreambong.tv/32071c1e5bea169796a8fdca204bc7193716ea6b/9cc3be9eb799d5ad05419213892eda15/1797839131/live/_definst_//playlist.m3u8
-#EXTINF:-1 group-title="Xoilac365",19:45 21/12 ⚽ Ibri Scc Vs Al Nahda Sc
-https://v1.livestreambong.tv/937384b3e9d389fa2d7f58ccd487a94dcbc7efae/9cc3be9eb799d5ad05419213892eda15/1797839132/live/_definst_//playlist.m3u8
+https://v1.livestreambong.tv/6153d0b20782322f765b7a3e196e256e5d56bd9a/9cc3be9eb799d5ad05419213892eda15/1797840006/live/_definst_//playlist.m3u8
+#EXTINF:-1 group-title="Xoilac365",03:00 21/12 ⚽ Arsenal De Sarandi Vs Deportivo Camioneros
+https://v1.livestreambong.tv/ab84333505bb22825664ffb3ea632ea07a202866/9cc3be9eb799d5ad05419213892eda15/1797840007/live/_definst_//playlist.m3u8
+#EXTINF:-1 group-title="Xoilac365",20:00 21/12 ⚽ Negele Arsi Vs Welwalo Adigrat
+https://v1.livestreambong.tv/c498cfb284333f72f881cfcc36bfb2f7c67301aa/9cc3be9eb799d5ad05419213892eda15/1797840008/live/_definst_//playlist.m3u8
 #EXTINF:-1 group-title="90Phut",01:30 21/12 ⚽ FC Schalke 04 vs Borussia Mönchengladbach
-https://v1.livestreambong.tv/0a3c174f370b8b43203314614aba48d31e5a7d1e/9cc3be9eb799d5ad05419213892eda15/1797839133/live/_definst_//playlist.m3u8
-#EXTINF:-1 group-title="90Phut",23:00 19/12 ⚽ Esenler Erokspor Vs Besiktas
-https://v1.livestreambong.tv/79eab444efb58fe67fb14a0d488716c13b7ca46c/9cc3be9eb799d5ad05419213892eda15/1797839134/live/_definst_//playlist.m3u8
+https://v1.livestreambong.tv/9fb6116c08ebb2dc3c359fbb20a9a36eee73c5af/9cc3be9eb799d5ad05419213892eda15/1797840009/live/_definst_//playlist.m3u8
+#EXTINF:-1 group-title="90Phut",04:00 21/12 ⚽ Memphis Grizzlies Vs Phoenix Suns
+https://v1.livestreambong.tv/0e1af7895aa7663bee2722254bb27d15b9fe0bf8/9cc3be9eb799d5ad05419213892eda15/1797840010/live/_definst_//playlist.m3u8
 #EXTINF:-1 group-title="Xoilac86",01:30 21/12 ⚽ FC Schalke 04 vs Borussia Mönchengladbach
-https://v1.livestreambong.tv/d9152a5e6f85fa4c1f8a424a5dd37ebb87179742/9cc3be9eb799d5ad05419213892eda15/1797839135/live/_definst_//playlist.m3u8
-#EXTINF:-1 group-title="Xoilac86",05:00 21/12 ⚽ Boca vs Amigos De Tevez
-https://v1.livestreambong.tv/65bdad3ad53825f39e15f93706dca186a9fbd475/9cc3be9eb799d5ad05419213892eda15/1797839136/live/_definst_//playlist.m3u8
-#EXTINF:-1 group-title="Xoilac86",16:30 21/12 ⚽ Chinland FC vs Shan United
-https://v1.livestreambong.tv/56545ceaf116161e6ee299da5b5a827c235def2f/9cc3be9eb799d5ad05419213892eda15/1797839137/live/_definst_//playlist.m3u8
+https://v1.livestreambong.tv/3740f2d5f65d23dac88f5f12829b713c4e593370/9cc3be9eb799d5ad05419213892eda15/1797840011/live/_definst_//playlist.m3u8
+#EXTINF:-1 group-title="Xoilac86",15:00 21/12 ⚽ Macarthur FC vs Central Coast Mariners FC
+https://v1.livestreambong.tv/1e7d1a5825888706e4386cc374cf1450c1404dda/9cc3be9eb799d5ad05419213892eda15/1797840012/live/_definst_//playlist.m3u8
 #EXTINF:-1 group-title="Socolive",01:30 21/12 ⚽ FC Schalke 04 vs Borussia Mönchengladbach
-https://v1.livestreambong.tv/954565126266004df122b047d652b09d5e948e8e/9cc3be9eb799d5ad05419213892eda15/1797839138/live/_definst_//playlist.m3u8
-#EXTINF:-1 group-title="Socolive",03:00 21/12 ⚽ Dep La Coruna vs Real Madrid CF
-https://v1.livestreambong.tv/a03a4424063222371544e8d484cc2745c1b3b874/9cc3be9eb799d5ad05419213892eda15/1797839139/live/_definst_//playlist.m3u8
-#EXTINF:-1 group-title="Socolive",03:00 21/12 ⚽ Arsenal De Sarandi Vs Deportivo Camioneros
-https://v1.livestreambong.tv/3387a9c6abc6572b0875112c521a54746821a328/9cc3be9eb799d5ad05419213892eda15/1797839140/live/_definst_//playlist.m3u8
-#EXTINF:-1 group-title="Socolive",18:00 21/12 ⚽ Hai Phong Fc vs Ho Chi Minh
-https://v1.livestreambong.tv/1b3fe8952a4f3507ec6aafebf989ac800e6b2ca6/9cc3be9eb799d5ad05419213892eda15/1797839141/live/_definst_//playlist.m3u8
+https://v1.livestreambong.tv/3e8452fc0ed3528baa3539c9bed1010e4a9bd78e/9cc3be9eb799d5ad05419213892eda15/1797840014/live/_definst_//playlist.m3u8
+#EXTINF:-1 group-title="Socolive",01:30 21/12 ⚽ Fortuna Dusseldorf Vs Rot Weiss Essen
+https://v1.livestreambong.tv/72a1784cde7d7e56216f8dc7e792a69d50bce038/9cc3be9eb799d5ad05419213892eda15/1797840015/live/_definst_//playlist.m3u8
+#EXTINF:-1 group-title="Socolive",17:00 21/12 ⚽ Lazio R Vs Verona Youth
+https://v1.livestreambong.tv/c34d9b926ecf3b9849532eedd378058ea9f11267/9cc3be9eb799d5ad05419213892eda15/1797840016/live/_definst_//playlist.m3u8
 #EXTINF:-1 group-title="EN · BLV Anh",EN · CBS Sports Golazo
 https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8
 #EXTINF:-1 group-title="EN · BLV Anh",EN · Premier Sports
