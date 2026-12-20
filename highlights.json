@@ -1,7 +1,233 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-19T04:04:24Z",
+  "generatedAt": "2026-12-20T00:15:47Z",
   "matches": [
+    {
+      "competition": "la-liga",
+      "home": "Barcelona",
+      "away": "Real Sociedad",
+      "scoreHome": 3,
+      "scoreAway": 0,
+      "matchDate": "2026-12-19T20:00:00Z",
+      "espnEventId": "401882762",
+      "sources": []
+    },
+    {
+      "competition": "premier-league",
+      "home": "Liverpool",
+      "away": "Tottenham Hotspur",
+      "scoreHome": 2,
+      "scoreAway": 1,
+      "matchDate": "2026-12-19T17:30:00Z",
+      "espnEventId": "401879200",
+      "sources": [
+        {
+          "kind": "youtube",
+          "ref": "2Sj_JEAU5rg",
+          "label": "NBC Sports",
+          "official": true,
+          "durationSec": null,
+          "addedAt": "2026-12-20T00:12:18Z"
+        },
+        {
+          "kind": "youtube",
+          "ref": "4k06BmzjORg",
+          "label": "Tottenham Hotspur",
+          "official": false,
+          "durationSec": null,
+          "addedAt": "2026-12-20T00:12:21Z"
+        },
+        {
+          "kind": "youtube",
+          "ref": "UNGqV5GAVvk",
+          "label": "Telemundo Deportes",
+          "official": false,
+          "durationSec": null,
+          "addedAt": "2026-12-20T00:14:38Z"
+        }
+      ]
+    },
+    {
+      "competition": "la-liga",
+      "home": "Osasuna",
+      "away": "Villarreal",
+      "scoreHome": 1,
+      "scoreAway": 3,
+      "matchDate": "2026-12-19T17:30:00Z",
+      "espnEventId": "401882760",
+      "sources": [
+        {
+          "kind": "espn-mp4",
+          "ref": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1219/fad61a40-0f38-46a9-ba87-47ed66f2b2e6/fad61a40-0f38-46a9-ba87-47ed66f2b2e6.mp4",
+          "label": "ESPN",
+          "official": true,
+          "durationSec": 72,
+          "addedAt": "2026-12-20T00:12:43Z"
+        }
+      ]
+    },
+    {
+      "competition": "la-liga",
+      "home": "Valencia",
+      "away": "Espanyol",
+      "scoreHome": 0,
+      "scoreAway": 2,
+      "matchDate": "2026-12-19T15:15:00Z",
+      "espnEventId": "401882757",
+      "sources": [
+        {
+          "kind": "espn-mp4",
+          "ref": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1219/1299f5b2-11cc-48f9-909c-3686ff13c660/1299f5b2-11cc-48f9-909c-3686ff13c660.mp4",
+          "label": "ESPN",
+          "official": true,
+          "durationSec": 74,
+          "addedAt": "2026-12-20T00:12:39Z"
+        }
+      ]
+    },
+    {
+      "competition": "premier-league",
+      "home": "AFC Bournemouth",
+      "away": "Coventry City",
+      "scoreHome": 1,
+      "scoreAway": 1,
+      "matchDate": "2026-12-19T15:00:00Z",
+      "espnEventId": "401878740",
+      "sources": [
+        {
+          "kind": "youtube",
+          "ref": "ubp8tj_h2hM",
+          "label": "NBC Sports",
+          "official": true,
+          "durationSec": null,
+          "addedAt": "2026-12-20T00:11:53Z"
+        },
+        {
+          "kind": "youtube",
+          "ref": "2uS17q_QpJw",
+          "label": "Telemundo Deportes",
+          "official": false,
+          "durationSec": null,
+          "addedAt": "2026-12-20T00:11:55Z"
+        }
+      ]
+    },
+    {
+      "competition": "premier-league",
+      "home": "Leeds United",
+      "away": "Fulham",
+      "scoreHome": 3,
+      "scoreAway": 0,
+      "matchDate": "2026-12-19T15:00:00Z",
+      "espnEventId": "401879201",
+      "sources": [
+        {
+          "kind": "youtube",
+          "ref": "7HMnRcndZrs",
+          "label": "NBC Sports",
+          "official": true,
+          "durationSec": null,
+          "addedAt": "2026-12-20T00:12:01Z"
+        },
+        {
+          "kind": "youtube",
+          "ref": "11SEUgriauI",
+          "label": "Leeds United Official",
+          "official": false,
+          "durationSec": null,
+          "addedAt": "2026-12-20T00:12:02Z"
+        }
+      ]
+    },
+    {
+      "competition": "premier-league",
+      "home": "Manchester City",
+      "away": "Hull City",
+      "scoreHome": 2,
+      "scoreAway": 1,
+      "matchDate": "2026-12-19T15:00:00Z",
+      "espnEventId": "401879199",
+      "sources": [
+        {
+          "kind": "youtube",
+          "ref": "snD7BXMRfrc",
+          "label": "NBC Sports",
+          "official": true,
+          "durationSec": null,
+          "addedAt": "2026-12-20T00:12:09Z"
+        },
+        {
+          "kind": "youtube",
+          "ref": "woaWgq1axhE",
+          "label": "Hull City",
+          "official": false,
+          "durationSec": null,
+          "addedAt": "2026-12-20T00:12:11Z"
+        },
+        {
+          "kind": "youtube",
+          "ref": "9jT6-jEjg5I",
+          "label": "Telemundo Deportes",
+          "official": false,
+          "durationSec": null,
+          "addedAt": "2026-12-20T00:14:31Z"
+        }
+      ]
+    },
+    {
+      "competition": "la-liga",
+      "home": "Sevilla",
+      "away": "Racing Santander",
+      "scoreHome": 4,
+      "scoreAway": 0,
+      "matchDate": "2026-12-19T13:00:00Z",
+      "espnEventId": "401882758",
+      "sources": [
+        {
+          "kind": "espn-mp4",
+          "ref": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1219/d1017665-4d93-4082-b655-ca50d29396ef/d1017665-4d93-4082-b655-ca50d29396ef.mp4",
+          "label": "ESPN",
+          "official": true,
+          "durationSec": 73,
+          "addedAt": "2026-12-20T00:12:34Z"
+        }
+      ]
+    },
+    {
+      "competition": "premier-league",
+      "home": "Brentford",
+      "away": "Newcastle United",
+      "scoreHome": 1,
+      "scoreAway": 4,
+      "matchDate": "2026-12-19T12:30:00Z",
+      "espnEventId": "401879203",
+      "sources": [
+        {
+          "kind": "youtube",
+          "ref": "k0rFNOzqhYM",
+          "label": "NBC Sports",
+          "official": true,
+          "durationSec": null,
+          "addedAt": "2026-12-20T00:11:45Z"
+        },
+        {
+          "kind": "youtube",
+          "ref": "b1yMLYz7RPk",
+          "label": "Newcastle United",
+          "official": false,
+          "durationSec": null,
+          "addedAt": "2026-12-20T00:11:47Z"
+        },
+        {
+          "kind": "youtube",
+          "ref": "5OlZ4c9xC1c",
+          "label": "USA Sports",
+          "official": false,
+          "durationSec": null,
+          "addedAt": "2026-12-20T00:14:03Z"
+        }
+      ]
+    },
     {
       "competition": "conference-league",
       "home": "Ajax Amsterdam",
@@ -206,6 +432,14 @@
           "official": false,
           "durationSec": null,
           "addedAt": "2026-12-19T04:03:03Z"
+        },
+        {
+          "kind": "youtube",
+          "ref": "2g95W_vWXKI",
+          "label": "NBC Sports",
+          "official": true,
+          "durationSec": null,
+          "addedAt": "2026-12-20T00:12:29Z"
         }
       ]
     },
