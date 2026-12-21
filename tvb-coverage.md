@@ -1,24 +1,25 @@
-# TVB coverage — 2026-12-21T01:01:36Z
+# TVB coverage — 2026-12-21T11:17:36Z
 
-tvb-yt.json: **1712 series** (previous file: 1712); new additions: 0; removed: 0 (dedupe: 181)
+tvb-yt.json: **1703 series** (previous file: 1712); new additions: 1; removed: 10 (dedupe: 177)
 
 | channel | playlists on YouTube | in file | excluded | gone from tab |
 |---|---|---|---|---|
-| TVB_Vietnam | 1380 | 1282 | 98 | 2 |
+| TVB_Vietnam | 1377 | 1280 | 97 | 5 |
 | tvbsitcomvietnam | 14 | 14 | 0 | 0 |
-| tvb_kenhkinhdien | 159 | 153 | 6 | 0 |
+| tvb_kenhkinhdien | 155 | 149 | 6 | 4 |
 | tvbtuyentapdacsac | 339 | 69 | 270 | 0 |
-| tvbduyentinh | 94 | 84 | 10 | 0 |
+| tvbduyentinh | 90 | 82 | 8 | 2 |
 | rapphimso9 | 4 | 4 | 0 | 0 |
-| tvblivecung | 164 | 104 | 60 | 0 |
+| tvblivecung | 162 | 103 | 59 | 1 |
 
 Exclusion reasons (all channels):
 - filter: 263
-- dedupe: 181
+- dedupe: 177
 
-## New additions (0)
+## New additions (1)
+- [free/TVB_Vietnam] Người Hồng Kông Ở Bắc Kinh — 3 eps (PLirxsEkduv0OKjrzEsxrye_ZsBOiM0WCD)
 
-## Dedupe (181 copies collapsed)
+## Dedupe (177 copies collapsed)
 - [members/TVB_Vietnam] Đối Tác Hôn Nhân → kept PLIUQoPEXR_es (TVB_Vietnam/gold)
 - [free/tvbduyentinh] Tình Yêu Không Ranh Giới → kept PLV7lKNQfdlJI (TVB_Vietnam/gold)
 - [free/tvbduyentinh] Phong Cách Đàn Ông → kept PLNvZgSiHfE3I (TVB_Vietnam/gold)
@@ -93,7 +94,6 @@ Exclusion reasons (all channels):
 - [vip/TVB_Vietnam] Bằng Chứng Thép VI → kept PLirxsEkduv0P2NwQNKxGROnL5NfinzcaS (TVB_Vietnam/gold)
 - [free/tvbtuyentapdacsac] Bằng Chứng Thép VI → kept PLirxsEkduv0P2NwQNKxGROnL5NfinzcaS (TVB_Vietnam/gold)
 - [members/TVB_Vietnam] Người Hùng Blouse Trắng → kept PLirxsEkduv0NMU6sf-ama6PMQbEBFcmYu (TVB_Vietnam/gold)
-- [free/tvblivecung] Người Hùng Blouse Trắng → kept PLirxsEkduv0NMU6sf-ama6PMQbEBFcmYu (TVB_Vietnam/gold)
 - [members/TVB_Vietnam] Câu Chuyện Huyền Ảo → kept PLirxsEkduv0OC7zWh5SNvHUnHFEtm0CSq (TVB_Vietnam/gold)
 - [free/tvbduyentinh] Vợ Tôi Là Đặc Công → kept PLirxsEkduv0Mh8XwySOmn0W928IrfLgVE (TVB_Vietnam/gold)
 - [gold/TVB_Vietnam] Yêu Em Lúc Ngây Thơ → kept PLirxsEkduv0OVzAK3m6ctogyGkqI4J93b (TVB_Vietnam/gold)
@@ -114,7 +114,6 @@ Exclusion reasons (all channels):
 - [free/tvb_kenhkinhdien] Chuyện Tình Cô Gái Tóc Bạc → kept PLirxsEkduv0NNiPeEG8l7GUC6dTHKMIV1 (TVB_Vietnam/gold)
 - [free/tvblivecung] Danh Tiếng Gia Tộc II → kept PLirxsEkduv0OXQOOrHyjX51_qZBXBpQB0 (TVB_Vietnam/gold)
 - [free/tvb_kenhkinhdien] Quyết Chiến Thiếu Lâm Tự → kept PLirxsEkduv0Ns3uMVz4i0vWLCUzTYYgH7 (TVB_Vietnam/gold)
-- [free/tvbduyentinh] Duyên Tình Tây Sương → kept PLirxsEkduv0N3X0yTfAQTS7w0AKGzupVS (TVB_Vietnam/gold)
 - [free/tvbtuyentapdacsac] Duyên Tình Tây Sương → kept PLirxsEkduv0N3X0yTfAQTS7w0AKGzupVS (TVB_Vietnam/gold)
 - [free/tvbtuyentapdacsac] Bích Huyết Thanh Thiên Dương Gia Tướng → kept PLirxsEkduv0OwB5uldIru3pAt0P4o0X5A (TVB_Vietnam/gold)
 - [free/tvbtuyentapdacsac] Lâm Thế Vinh → kept PLirxsEkduv0OA529jkVMZPV0U1zj6y881 (TVB_Vietnam/gold)
@@ -139,7 +138,9 @@ Exclusion reasons (all channels):
 - [free/tvbtuyentapdacsac] Khám Phá Cõi Âm → kept PLirxsEkduv0NiD2qRIa6FE4CJndQ1vLhC (TVB_Vietnam/gold)
 - [free/tvbtuyentapdacsac] Truyện Từ Thế Giới Bên Kia → kept PLirxsEkduv0OC745FVXjpRrMUY0ZoD0XY (TVB_Vietnam/gold)
 - [free/tvbtuyentapdacsac] Tiết Đinh San → kept PLirxsEkduv0Ocnld5DfMGB6vlu4BNwxrg (TVB_Vietnam/gold)
-- … and 61 more (full list in tvb-coverage.json)
+- [free/tvbtuyentapdacsac] Cương Thi Đạo Trưởng II → kept PLirxsEkduv0MVs79n97GuSuqfJVfUIRMA (TVB_Vietnam/gold)
+- [free/tvblivecung] Ước Mơ Xa Vời → kept PLirxsEkduv0PQH7z5Mg8923l6kEDVZL9F (TVB_Vietnam/gold)
+- … and 57 more (full list in tvb-coverage.json)
 - KEPT SEPARATE: toa an luong tam (1994): same title+year matched to different tmdbIds (different films sharing a name) — kept separate
 - KEPT SEPARATE: than dieu dai hiep (1983): same title+year matched to different tmdbIds (different films sharing a name) — kept separate
 - KEPT SEPARATE: ma nu si tinh (None): same title+year matched to different tmdbIds (different films sharing a name) — kept separate
@@ -163,6 +164,6 @@ Resolved titles: 803; claimed by a series in the file: 638; unclaimed: 165 (foun
 - FOUND-NOT-IN-FILE: Thiên Tử Đồ Long (tmdb 109197): PLVY6WCT1_gMVS4nUl0B34SONnbweoT-cg [clips/tvbtuyentapdacsac], PLVY6WCT1_gMXNXz_yhGTUrxP5VO2UCm7- [clips/tvbtuyentapdacsac]
 - FOUND-NOT-IN-FILE: Đội Chống Tệ Nạn (tmdb 87621): PLVY6WCT1_gMUNE64eu4FSaz9hxXkLKeVV [clips/tvbtuyentapdacsac]
 
-## Warnings: 4 partial fetches (fetched notably fewer episodes than the catalogue lists — usually videos deleted/private on YouTube's side); details in tvb-coverage.json
+## Warnings: 40 partial fetches (fetched notably fewer episodes than the catalogue lists — usually videos deleted/private on YouTube's side); details in tvb-coverage.json
 
-Loose-video probe: 2026-12-20T11:13:17Z (per-channel findings in tvb-coverage.json)
+Loose-video probe: 2026-12-21T11:13:13Z (per-channel findings in tvb-coverage.json)

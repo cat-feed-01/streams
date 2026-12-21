@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-21T01:01:36Z",
+ "generatedAt": "2026-12-21T11:17:36Z",
  "forFile": "tvb-yt.json",
- "fileGeneratedAt": "2026-12-21T01:01:36Z",
- "seriesInFile": 1712,
+ "fileGeneratedAt": "2026-12-21T11:17:36Z",
+ "seriesInFile": 1703,
  "seriesInPreviousFile": 1712,
  "guard": {
   "tripped": false,
@@ -10,12 +10,12 @@
  },
  "channels": {
   "TVB_Vietnam": {
-   "playlistsOnYouTube": 1380,
+   "playlistsOnYouTube": 1377,
    "byKind": {
-    "series": 1379,
+    "series": 1376,
     "live": 1
    },
-   "included": 1282,
+   "included": 1280,
    "excluded": [
     {
      "pid": "PLeNo-kNsx9HA",
@@ -434,14 +434,6 @@
      "detail": "kept copy PLirxsEkduv0MWKshOZoS913UWkC6ZjK_9 wins inside the member array by tier order (gold > vip > members > free): gold over gold"
     },
     {
-     "pid": "PLirxsEkduv0OKjrzEsxrye_ZsBOiM0WCD",
-     "title": "[Phim Tình Cảm TVB] Người Hồng Kông Ở Bắc Kinh",
-     "kind": "series",
-     "tier": "free",
-     "reason": "dedupe",
-     "detail": "kept copy PLirxsEkduv0Pq3tvS_YMkGqAemzBaVEKv wins inside the member array by tier order (gold > vip > members > free): gold over free"
-    },
-    {
      "pid": "PLirxsEkduv0P2TrMn_aeO_kRxe2NnlUmM",
      "title": "[Thành Viên Vàng] Lực Lượng Phản Ứng",
      "kind": "series",
@@ -804,6 +796,18 @@
    ],
    "goneFromTab": [
     {
+     "pid": "PLirxsEkduv0N6c3QawTsHpCsvqaFH_Nc1",
+     "title": "Người Hong Kong Ở Bắc Kinh"
+    },
+    {
+     "pid": "PLirxsEkduv0OkwERsUTIHZQszLxwmwGgt",
+     "title": "Sui Gia Nan Giải"
+    },
+    {
+     "pid": "PLirxsEkduv0OqjC915OkucfxqCII_Y6KS",
+     "title": "Nghĩa Hải Hào Tình"
+    },
+    {
      "pid": "PL5zWu0xHUg3HGGmHkuPULXzdAk_S5gnMs",
      "title": "Thiên Long Bát Bộ 1997 (TVB)"
     },
@@ -823,11 +827,11 @@
    "goneFromTab": []
   },
   "tvb_kenhkinhdien": {
-   "playlistsOnYouTube": 159,
+   "playlistsOnYouTube": 155,
    "byKind": {
-    "series": 159
+    "series": 155
    },
-   "included": 153,
+   "included": 149,
    "excluded": [
     {
      "pid": "PLRMJG_SGxpM4",
@@ -878,7 +882,24 @@
      "detail": "kept copy PLirxsEkduv0MMd5NQ2bEwJ_LExLuiL-uI is from the member channel array (TVB_Vietnam/gold); the same title+year from another channel is a duplicate"
     }
    ],
-   "goneFromTab": []
+   "goneFromTab": [
+    {
+     "pid": "PLlKb8qJcRPIYVHChZ27N1wZfP6b3JFlAU",
+     "title": "Biên Thành Lãng Tử"
+    },
+    {
+     "pid": "PLlKb8qJcRPIYqr1juP1Ijov15kS0Ndosg",
+     "title": "Sinh Tử Có Nhau"
+    },
+    {
+     "pid": "PLlKb8qJcRPIYO79N-OMQx3_Vhy6lzMdeC",
+     "title": "Ngọc Diện Phi Hồ"
+    },
+    {
+     "pid": "PLlKb8qJcRPIbGylYyWNy-GtC3PEt4qUJx",
+     "title": "Bản Năng"
+    }
+   ]
   },
   "tvbtuyentapdacsac": {
    "playlistsOnYouTube": 339,
@@ -3052,12 +3073,12 @@
    "goneFromTab": []
   },
   "tvbduyentinh": {
-   "playlistsOnYouTube": 94,
+   "playlistsOnYouTube": 90,
    "byKind": {
-    "series": 93,
+    "series": 89,
     "live": 1
    },
-   "included": 84,
+   "included": 82,
    "excluded": [
     {
      "pid": "PLKOOaCmB7pZw",
@@ -3116,22 +3137,6 @@
      "detail": "kept copy PLirxsEkduv0OVzAK3m6ctogyGkqI4J93b is from the member channel array (TVB_Vietnam/gold); the same title+year from another channel is a duplicate"
     },
     {
-     "pid": "PLrc2zkv68n0W8z-N_8xKSaTDKajEj4LUJ",
-     "title": "Duyên Tình Tây Sương",
-     "kind": "series",
-     "tier": "free",
-     "reason": "dedupe",
-     "detail": "kept copy PLirxsEkduv0N3X0yTfAQTS7w0AKGzupVS is from the member channel array (TVB_Vietnam/gold); the same title+year from another channel is a duplicate"
-    },
-    {
-     "pid": "PLrc2zkv68n0UnpOxpWIDPQOTsUSqEkohY",
-     "title": "Thử Thách",
-     "kind": "series",
-     "tier": "free",
-     "reason": "dedupe",
-     "detail": "kept copy PLirxsEkduv0PVuh0j7jF65_JgpkTTCLlf is from the member channel array (TVB_Vietnam/free); the same title+year from another channel is a duplicate"
-    },
-    {
      "pid": "PLrc2zkv68n0WH9y-l9sU7CXOQ0fqfguP2",
      "title": "[Live] Se Duyên",
      "kind": "live",
@@ -3140,7 +3145,16 @@
      "detail": "kind=live — not a series playlist"
     }
    ],
-   "goneFromTab": []
+   "goneFromTab": [
+    {
+     "pid": "PLrc2zkv68n0X_zru50cCqV0DCRDN0QGpa",
+     "title": "Hạt Giống Hy Vọng"
+    },
+    {
+     "pid": "PLrc2zkv68n0VKp2IAHaaVPz2p6jQfrLeR",
+     "title": "Ba Họ Một Nhà"
+    }
+   ]
   },
   "rapphimso9": {
    "playlistsOnYouTube": 4,
@@ -3152,12 +3166,12 @@
    "goneFromTab": []
   },
   "tvblivecung": {
-   "playlistsOnYouTube": 164,
+   "playlistsOnYouTube": 162,
    "byKind": {
-    "series": 143,
+    "series": 141,
     "live": 21
    },
-   "included": 104,
+   "included": 103,
    "excluded": [
     {
      "pid": "PLPZ-4sTGHspc",
@@ -3408,14 +3422,6 @@
      "detail": "kept copy PLirxsEkduv0Mo14buGVjliT9fsANBg75B is from the member channel array (TVB_Vietnam/free); the same title+year from another channel is a duplicate"
     },
     {
-     "pid": "PLY8Q60gUKhv_4k4s4rU07qZw0IDbw1RYU",
-     "title": "Người Hùng Blouse Trắng",
-     "kind": "series",
-     "tier": "free",
-     "reason": "dedupe",
-     "detail": "kept copy PLirxsEkduv0NMU6sf-ama6PMQbEBFcmYu is from the member channel array (TVB_Vietnam/gold); the same title+year from another channel is a duplicate"
-    },
-    {
      "pid": "PLY8Q60gUKhv9f_pAAlD7FwZDdqe4zpL1x",
      "title": "Nhật Ký Nghề Bay",
      "kind": "series",
@@ -3640,7 +3646,12 @@
      "detail": "kind=live — not a series playlist"
     }
    ],
-   "goneFromTab": []
+   "goneFromTab": [
+    {
+     "pid": "PLY8Q60gUKhv-rIbTSGLDtc5h7QqG2qzCn",
+     "title": "Cường Kiếm"
+    }
+   ]
   }
  },
  "supplementary": [
@@ -3655,8 +3666,87 @@
    "inFile": true
   }
  ],
- "newAdditions": [],
- "removedFromFile": [],
+ "newAdditions": [
+  {
+   "pid": "PLirxsEkduv0OKjrzEsxrye_ZsBOiM0WCD",
+   "title": "Người Hồng Kông Ở Bắc Kinh",
+   "channel": "TVB_Vietnam",
+   "tier": "free",
+   "episodes": 3
+  }
+ ],
+ "removedFromFile": [
+  {
+   "pid": "PLirxsEkduv0N6c3QawTsHpCsvqaFH_Nc1",
+   "title": "Người Hong Kong Ở Bắc Kinh",
+   "channel": "TVB_Vietnam",
+   "tier": "free",
+   "reason": "gone: playlist no longer appears on any channel tab"
+  },
+  {
+   "pid": "PLirxsEkduv0OkwERsUTIHZQszLxwmwGgt",
+   "title": "Sui Gia Nan Giải",
+   "channel": "TVB_Vietnam",
+   "tier": "free",
+   "reason": "gone: playlist no longer appears on any channel tab"
+  },
+  {
+   "pid": "PLirxsEkduv0OqjC915OkucfxqCII_Y6KS",
+   "title": "Nghĩa Hải Hào Tình",
+   "channel": "TVB_Vietnam",
+   "tier": "free",
+   "reason": "gone: playlist no longer appears on any channel tab"
+  },
+  {
+   "pid": "PLlKb8qJcRPIYVHChZ27N1wZfP6b3JFlAU",
+   "title": "Biên Thành Lãng Tử",
+   "channel": "tvb_kenhkinhdien",
+   "tier": "free",
+   "reason": "gone: playlist no longer appears on any channel tab"
+  },
+  {
+   "pid": "PLlKb8qJcRPIYqr1juP1Ijov15kS0Ndosg",
+   "title": "Sinh Tử Có Nhau",
+   "channel": "tvb_kenhkinhdien",
+   "tier": "free",
+   "reason": "gone: playlist no longer appears on any channel tab"
+  },
+  {
+   "pid": "PLlKb8qJcRPIYO79N-OMQx3_Vhy6lzMdeC",
+   "title": "Ngọc Diện Phi Hồ",
+   "channel": "tvb_kenhkinhdien",
+   "tier": "free",
+   "reason": "gone: playlist no longer appears on any channel tab"
+  },
+  {
+   "pid": "PLlKb8qJcRPIbGylYyWNy-GtC3PEt4qUJx",
+   "title": "Bản Năng",
+   "channel": "tvb_kenhkinhdien",
+   "tier": "free",
+   "reason": "gone: playlist no longer appears on any channel tab"
+  },
+  {
+   "pid": "PLrc2zkv68n0X_zru50cCqV0DCRDN0QGpa",
+   "title": "Hạt Giống Hy Vọng",
+   "channel": "tvbduyentinh",
+   "tier": "free",
+   "reason": "gone: playlist no longer appears on any channel tab"
+  },
+  {
+   "pid": "PLrc2zkv68n0VKp2IAHaaVPz2p6jQfrLeR",
+   "title": "Ba Họ Một Nhà",
+   "channel": "tvbduyentinh",
+   "tier": "free",
+   "reason": "gone: playlist no longer appears on any channel tab"
+  },
+  {
+   "pid": "PLY8Q60gUKhv-rIbTSGLDtc5h7QqG2qzCn",
+   "title": "Cường Kiếm",
+   "channel": "tvblivecung",
+   "tier": "free",
+   "reason": "gone: playlist no longer appears on any channel tab"
+  }
+ ],
  "dedupe": {
   "removed": [
    {
@@ -3676,7 +3766,7 @@
     "title": "Tình Yêu Không Ranh Giới",
     "channel": "tvbduyentinh",
     "tier": "free",
-    "episodes": 26,
+    "episodes": 27,
     "keptPid": "PLV7lKNQfdlJI",
     "keptChannel": "TVB_Vietnam",
     "keptTier": "gold",
@@ -3688,7 +3778,7 @@
     "title": "Phong Cách Đàn Ông",
     "channel": "tvbduyentinh",
     "tier": "free",
-    "episodes": 16,
+    "episodes": 17,
     "keptPid": "PLNvZgSiHfE3I",
     "keptChannel": "TVB_Vietnam",
     "keptTier": "gold",
@@ -4548,18 +4638,6 @@
     "reason": "kept copy PLirxsEkduv0NMU6sf-ama6PMQbEBFcmYu wins inside the member array by tier order (gold > vip > members > free): gold over members"
    },
    {
-    "pid": "PLY8Q60gUKhv_4k4s4rU07qZw0IDbw1RYU",
-    "title": "Người Hùng Blouse Trắng",
-    "channel": "tvblivecung",
-    "tier": "free",
-    "episodes": 25,
-    "keptPid": "PLirxsEkduv0NMU6sf-ama6PMQbEBFcmYu",
-    "keptChannel": "TVB_Vietnam",
-    "keptTier": "gold",
-    "keptEpisodes": 25,
-    "reason": "kept copy PLirxsEkduv0NMU6sf-ama6PMQbEBFcmYu is from the member channel array (TVB_Vietnam/gold); the same title+year from another channel is a duplicate"
-   },
-   {
     "pid": "PLirxsEkduv0NrVGDG-w28ejPgwevXyYNI",
     "title": "Câu Chuyện Huyền Ảo",
     "channel": "TVB_Vietnam",
@@ -4798,18 +4876,6 @@
     "keptTier": "gold",
     "keptEpisodes": 20,
     "reason": "kept copy PLirxsEkduv0Ns3uMVz4i0vWLCUzTYYgH7 is from the member channel array (TVB_Vietnam/gold); the same title+year from another channel is a duplicate"
-   },
-   {
-    "pid": "PLrc2zkv68n0W8z-N_8xKSaTDKajEj4LUJ",
-    "title": "Duyên Tình Tây Sương",
-    "channel": "tvbduyentinh",
-    "tier": "free",
-    "episodes": 20,
-    "keptPid": "PLirxsEkduv0N3X0yTfAQTS7w0AKGzupVS",
-    "keptChannel": "TVB_Vietnam",
-    "keptTier": "gold",
-    "keptEpisodes": 20,
-    "reason": "kept copy PLirxsEkduv0N3X0yTfAQTS7w0AKGzupVS is from the member channel array (TVB_Vietnam/gold); the same title+year from another channel is a duplicate"
    },
    {
     "pid": "PLVY6WCT1_gMUgcvIEqgae-sEXQwX9CXuH",
@@ -5134,18 +5200,6 @@
     "keptTier": "gold",
     "keptEpisodes": 30,
     "reason": "kept copy PLirxsEkduv0OnrVxlloHZrPqZkloOJqHC is from the member channel array (TVB_Vietnam/gold); the same title+year from another channel is a duplicate"
-   },
-   {
-    "pid": "PLirxsEkduv0OKjrzEsxrye_ZsBOiM0WCD",
-    "title": "Người Hồng Kông Ở Bắc Kinh",
-    "channel": "TVB_Vietnam",
-    "tier": "free",
-    "episodes": 3,
-    "keptPid": "PLirxsEkduv0Pq3tvS_YMkGqAemzBaVEKv",
-    "keptChannel": "TVB_Vietnam",
-    "keptTier": "gold",
-    "keptEpisodes": 20,
-    "reason": "kept copy PLirxsEkduv0Pq3tvS_YMkGqAemzBaVEKv wins inside the member array by tier order (gold > vip > members > free): gold over free"
    },
    {
     "pid": "PLY8Q60gUKhv96obhRejliTfa9rKm4qV5P",
@@ -5722,18 +5776,6 @@
     "keptTier": "free",
     "keptEpisodes": 31,
     "reason": "kept copy PLirxsEkduv0P8DunLDMOOMWRBnOYGnj_j is from the member channel array (TVB_Vietnam/free); the same title+year from another channel is a duplicate"
-   },
-   {
-    "pid": "PLrc2zkv68n0UnpOxpWIDPQOTsUSqEkohY",
-    "title": "Thử Thách",
-    "channel": "tvbduyentinh",
-    "tier": "free",
-    "episodes": 20,
-    "keptPid": "PLirxsEkduv0PVuh0j7jF65_JgpkTTCLlf",
-    "keptChannel": "TVB_Vietnam",
-    "keptTier": "free",
-    "keptEpisodes": 20,
-    "reason": "kept copy PLirxsEkduv0PVuh0j7jF65_JgpkTTCLlf is from the member channel array (TVB_Vietnam/free); the same title+year from another channel is a duplicate"
    },
    {
     "pid": "PLVY6WCT1_gMWD9NU7rmmodPwkwPtwV7k2",
@@ -7272,12 +7314,268 @@
  "warnings": {
   "suspiciousPartialFetches": [
    {
+    "pid": "PLirxsEkduv0PO-SLlBjafR1Ql9WRLMwtJ",
+    "tier": "members",
+    "channel": "TVB_Vietnam",
+    "title": "[Thành Viên Bạc] Bao La Vùng Trời",
+    "episodeCount": 40,
+    "fetched": 35
+   },
+   {
+    "pid": "PLb5rx0NzV9AA",
+    "tier": "free",
+    "channel": "TVB_Vietnam",
+    "title": "Thử Thách Nghiệt Ngã (phần 1)",
+    "episodeCount": 51,
+    "fetched": 16
+   },
+   {
+    "pid": "PLDck9IWiPRso",
+    "tier": "free",
+    "channel": "TVB_Vietnam",
+    "title": "Tiêu Thập Nhất Lang",
+    "episodeCount": 20,
+    "fetched": 17
+   },
+   {
+    "pid": "PLeNo-kNsx9HA",
+    "tier": "free",
+    "channel": "TVB_Vietnam",
+    "title": "Gặp Lại Người Bên Gối",
+    "episodeCount": 25,
+    "fetched": 8
+   },
+   {
+    "pid": "PLirxsEkduv0OYZP7X4vDbs5IS63m50ooi",
+    "tier": "free",
+    "channel": "TVB_Vietnam",
+    "title": "Giới thiệu",
+    "episodeCount": 6,
+    "fetched": 5
+   },
+   {
+    "pid": "PLirxsEkduv0PD877paa2Ui_9cWYXMvh5e",
+    "tier": "free",
+    "channel": "TVB_Vietnam",
+    "title": "Đô Thị Kinh Hoàng",
+    "episodeCount": 8,
+    "fetched": 4
+   },
+   {
+    "pid": "PLirxsEkduv0PvcGv3r2lyuWHTrlklK3nE",
+    "tier": "free",
+    "channel": "TVB_Vietnam",
+    "title": "Đường Vào Vô Tận",
+    "episodeCount": 20,
+    "fetched": 1
+   },
+   {
+    "pid": "PLirxsEkduv0NBE3aWfnFdVlmaDWw321IE",
+    "tier": "free",
+    "channel": "TVB_Vietnam",
+    "title": "Cut Bằng Chứng Thép VI",
+    "episodeCount": 13,
+    "fetched": 10
+   },
+   {
+    "pid": "PLirxsEkduv0My4b1L5rNvAwU1Zg2ffrHL",
+    "tier": "free",
+    "channel": "TVB_Vietnam",
+    "title": "[Phim Tình Cảm TVB] Tình Duyên Gõ Cửa",
+    "episodeCount": 21,
+    "fetched": 18
+   },
+   {
+    "pid": "PLirxsEkduv0MB8Cw0bQmr1okJQqM2Ecz0",
+    "tier": "free",
+    "channel": "TVB_Vietnam",
+    "title": "[Phim Tình Cảm TVB] Nhật Ký Nghề Bay",
+    "episodeCount": 2,
+    "fetched": 1
+   },
+   {
+    "pid": "PLirxsEkduv0OGCsa9LD6ExUcF05jF8aUb",
+    "tier": "free",
+    "channel": "TVB_Vietnam",
+    "title": "Xa Thi Mạn - Nữ hoàng tái xuất",
+    "episodeCount": 204,
+    "fetched": 81
+   },
+   {
+    "pid": "PLirxsEkduv0O4YMGD9CytFoHrl-AuBR7i",
+    "tier": "free",
+    "channel": "TVB_Vietnam",
+    "title": "Hồng Hy Quan",
+    "episodeCount": 30,
+    "fetched": 24
+   },
+   {
+    "pid": "PLirxsEkduv0Nz31sHbolAt8_NMhgB_Xp8",
+    "tier": "free",
+    "channel": "TVB_Vietnam",
+    "title": "[Tổng hợp] Người Đẹp Vào Bếp",
+    "episodeCount": 6,
+    "fetched": 4
+   },
+   {
+    "pid": "PLirxsEkduv0OvmcvkhaMzQ_vhev0GhzKJ",
+    "tier": "free",
+    "channel": "TVB_Vietnam",
+    "title": "PHIM LẺ CUỐI TUẦN",
+    "episodeCount": 58,
+    "fetched": 7
+   },
+   {
+    "pid": "PLirxsEkduv0PhnZz5Rddnxg0Vt5pVsSP7",
+    "tier": "free",
+    "channel": "TVB_Vietnam",
+    "title": "[Phim Tình Cảm TVB] Cánh Cửa Bí Mật",
+    "episodeCount": 3,
+    "fetched": 2
+   },
+   {
+    "pid": "PLirxsEkduv0MeVEnxaf_tsr4NR1A9HZdp",
+    "tier": "free",
+    "channel": "TVB_Vietnam",
+    "title": "[Phim Cổ Trang TVB] Trạng Sư Tống Thế Kiệt",
+    "episodeCount": 29,
+    "fetched": 24
+   },
+   {
+    "pid": "PLirxsEkduv0MmtF6fhthvUfFlUkiiFdXF",
+    "tier": "free",
+    "channel": "TVB_Vietnam",
+    "title": "[Phim Cổ Trang TVB] Rượu Đắng Tình Nồng",
+    "episodeCount": 25,
+    "fetched": 10
+   },
+   {
+    "pid": "PLirxsEkduv0NtsKTbUxg7MH_3MqjvnTkL",
+    "tier": "free",
+    "channel": "TVB_Vietnam",
+    "title": "Short",
+    "episodeCount": 14,
+    "fetched": 5
+   },
+   {
+    "pid": "PLirxsEkduv0N1xSWsLoNUfxdHjMuDUNhg",
+    "tier": "free",
+    "channel": "TVB_Vietnam",
+    "title": "Tòa Án Lương Tâm (Đặc sắc)",
+    "episodeCount": 59,
+    "fetched": 15
+   },
+   {
+    "pid": "PLirxsEkduv0Ncah8HFbuMA2kQsSvPTnNM",
+    "tier": "free",
+    "channel": "TVB_Vietnam",
+    "title": "[Phim Tình Cảm TVB] Truy Tìm Nàng Giọng Cao",
+    "episodeCount": 11,
+    "fetched": 1
+   },
+   {
+    "pid": "PLirxsEkduv0MItlRWrerUzKT0-a59hfTs",
+    "tier": "free",
+    "channel": "TVB_Vietnam",
+    "title": "LIVESTREAM",
+    "episodeCount": 66,
+    "fetched": 58
+   },
+   {
+    "pid": "PLirxsEkduv0P5CO7ggLHD7URt5zU0511p",
+    "tier": "free",
+    "channel": "TVB_Vietnam",
+    "title": "Đoạn phim đặc sắc",
+    "episodeCount": 97,
+    "fetched": 17
+   },
+   {
+    "pid": "PLf9R6EtlG0c4",
+    "tier": "free",
+    "channel": "tvbsitcomvietnam",
+    "title": "Mái Ấm Gia Đình Phần 2",
+    "episodeCount": 96,
+    "fetched": 68
+   },
+   {
+    "pid": "PLRMJG_SGxpM4",
+    "tier": "free",
+    "channel": "tvb_kenhkinhdien",
+    "title": "Anh Hùng Thủy Hử",
+    "episodeCount": 20,
+    "fetched": 4
+   },
+   {
+    "pid": "PLH1uYxffcd1Y",
+    "tier": "free",
+    "channel": "tvbtuyentapdacsac",
+    "title": "Trái Bí Lớn",
+    "episodeCount": 20,
+    "fetched": 14
+   },
+   {
+    "pid": "PLVY6WCT1_gMVmNIiweCE1SIp90c55Utdo",
+    "tier": "free",
+    "channel": "tvbtuyentapdacsac",
+    "title": "[Vietsub] TVB Show",
+    "episodeCount": 4,
+    "fetched": 3
+   },
+   {
+    "pid": "PLVY6WCT1_gMVeJjAT_WpV5XpHxspINdWw",
+    "tier": "free",
+    "channel": "tvbtuyentapdacsac",
+    "title": "[Vietsub] TVB Awards 2025",
+    "episodeCount": 5,
+    "fetched": 4
+   },
+   {
+    "pid": "PLVY6WCT1_gMUbSLNcbEhJohorMphS4Vso",
+    "tier": "free",
+    "channel": "tvbtuyentapdacsac",
+    "title": "[Phim Đài Loan] Đường Về Nhà",
+    "episodeCount": 34,
+    "fetched": 29
+   },
+   {
     "pid": "PLVY6WCT1_gMUqJh_hNp2tkQTf_Px0HtUM",
     "tier": "free",
     "channel": "tvbtuyentapdacsac",
     "title": "Danh Tiếng Gia Tộc II",
     "episodeCount": 46,
     "fetched": 40
+   },
+   {
+    "pid": "PLVY6WCT1_gMVpYu8vT88eg68PNx6WVls2",
+    "tier": "free",
+    "channel": "tvbtuyentapdacsac",
+    "title": "Mái Ấm Gia Đình",
+    "episodeCount": 9,
+    "fetched": 7
+   },
+   {
+    "pid": "PLVY6WCT1_gMU-puqVvO7SAjxUICFoyo2F",
+    "tier": "free",
+    "channel": "tvbtuyentapdacsac",
+    "title": "Loan Đao Phục Hận (Short)",
+    "episodeCount": 5,
+    "fetched": 3
+   },
+   {
+    "pid": "PLVY6WCT1_gMUG-Ed79IQHuU9qbUgiC06E",
+    "tier": "free",
+    "channel": "tvbtuyentapdacsac",
+    "title": "Mái Ấm Gia Đình phần 4",
+    "episodeCount": 1953,
+    "fetched": 1368
+   },
+   {
+    "pid": "PLVY6WCT1_gMVeO00hkXdptc9ycFtkxaWZ",
+    "tier": "free",
+    "channel": "tvbtuyentapdacsac",
+    "title": "GIẢI CỨU KHẨN CẤP",
+    "episodeCount": 5,
+    "fetched": 4
    },
    {
     "pid": "PLRpNcfK_fX7Y",
@@ -7288,6 +7586,14 @@
     "fetched": 13
    },
    {
+    "pid": "PLSGhKSrtMCyA",
+    "tier": "free",
+    "channel": "tvbduyentinh",
+    "title": "Phong Cách Đàn Ông",
+    "episodeCount": 20,
+    "fetched": 17
+   },
+   {
     "pid": "PLrc2zkv68n0UFqAb6IhVB7SCaSA_2kqLP",
     "tier": "free",
     "channel": "tvbduyentinh",
@@ -7296,17 +7602,41 @@
     "fetched": 28
    },
    {
+    "pid": "PLrc2zkv68n0VTHUfHzP6Q6Fn6xI7lnv1r",
+    "tier": "free",
+    "channel": "tvbduyentinh",
+    "title": "Kim Thạch Lương Duyên",
+    "episodeCount": 33,
+    "fetched": 20
+   },
+   {
     "pid": "PL__iePJoW80IYnWTz-JayFcEoNRqenY-Z",
     "tier": "free",
     "channel": "rapphimso9",
     "title": "Phim điện ảnh Mei Ah",
     "episodeCount": 159,
     "fetched": 94
+   },
+   {
+    "pid": "PL__iePJoW80Lt4DlzjZMTJhCsLBY2q-E6",
+    "tier": "free",
+    "channel": "rapphimso9",
+    "title": "TVB Movie",
+    "episodeCount": 261,
+    "fetched": 174
+   },
+   {
+    "pid": "PL__iePJoW80IWsPvYBdsl4ASsqO_HjWCk",
+    "tier": "free",
+    "channel": "rapphimso9",
+    "title": "Phim Cuối Tuần",
+    "episodeCount": 173,
+    "fetched": 61
    }
   ]
  },
  "looseVideos": {
-  "generatedAt": "2026-12-20T11:13:17Z",
+  "generatedAt": "2026-12-21T11:13:13Z",
   "channels": {
    "TVB_Vietnam": {
     "videosScanned": 450,
@@ -7520,8 +7850,6 @@
      {
       "baseTitle": "Mái Ấm Gia Đình (Come Home Love) phần 1",
       "episodesFound": [
-       544,
-       545,
        546,
        547,
        548,
@@ -7781,8 +8109,8 @@
        803,
        804
       ],
-      "episodeCount": 260,
-      "videos": 260,
+      "episodeCount": 258,
+      "videos": 258,
       "examples": [
        "Mái Ấm Gia Đình (Come Home Love) phần 1 | tập 804/804 | Lưu Đan, Lê Nặc Ý, Từ Vinh | TVB",
        "Mái Ấm Gia Đình (Come Home Love) phần 1 | tập 803/804 | Lưu Đan, Lê Nặc Ý, Từ Vinh | TVB",
@@ -7925,14 +8253,16 @@
        935,
        936,
        937,
-       938
+       938,
+       939,
+       940
       ],
-      "episodeCount": 134,
-      "videos": 67,
+      "episodeCount": 136,
+      "videos": 68,
       "examples": [
+       "Mái Ấm Gia Đình phần 2 (Come Home Love 2)  Tập 939+940 | Trương Kế Thông | Huỳnh Thúy Như | TVB",
        "Mái Ấm Gia Đình phần 2 (Come Home Love 2)  Tập 937+938 | Trương Kế Thông | Huỳnh Thúy Như | TVB",
-       "Mái Ấm Gia Đình phần 2 (Come Home Love 2)  Tập 935+936 | Trương Kế Thông | Huỳnh Thúy Như | TVB",
-       "Mái Ấm Gia Đình phần 2 (Come Home Love 2)  Tập 933+934 | Trương Kế Thông | Huỳnh Thúy Như | TVB"
+       "Mái Ấm Gia Đình phần 2 (Come Home Love 2)  Tập 935+936 | Trương Kế Thông | Huỳnh Thúy Như | TVB"
       ]
      },
      {
@@ -8266,14 +8596,15 @@
        327,
        328,
        329,
+       330,
        356
       ],
-      "episodeCount": 329,
-      "videos": 329,
+      "episodeCount": 330,
+      "videos": 330,
       "examples": [
+       "Phim TVB Nghĩa Nặng Tình Thâm 330 | Lưu Đan | Lý Tư Kỳ | Tiết Gia Yến |Quách Khả Doanh | Lưu Khải Uy",
        "Phim TVB Nghĩa Nặng Tình Thâm 329 | Lưu Đan | Lý Tư Kỳ | Tiết Gia Yến |Quách Khả Doanh | Lưu Khải Uy",
-       "Phim TVB Nghĩa Nặng Tình Thâm 328 | Lưu Đan | Lý Tư Kỳ | Tiết Gia Yến |Quách Khả Doanh | Lưu Khải Uy",
-       "Phim TVB Nghĩa Nặng Tình Thâm 327 | Lưu Đan | Lý Tư Kỳ | Tiết Gia Yến |Quách Khả Doanh | Lưu Khải Uy"
+       "Phim TVB Nghĩa Nặng Tình Thâm 328 | Lưu Đan | Lý Tư Kỳ | Tiết Gia Yến |Quách Khả Doanh | Lưu Khải Uy"
       ]
      },
      {
@@ -9764,13 +10095,12 @@
      {
       "baseTitle": "Pháp Sư Bất Đắc Dĩ phần 2 cắt",
       "episodesFound": [
-       12,
        13,
        14,
        15
       ],
-      "episodeCount": 4,
-      "videos": 4,
+      "episodeCount": 3,
+      "videos": 3,
       "examples": [
        "Pháp Sư Bất Đắc Dĩ phần 2 cắt tập 15_Giới hạn không nên vượt qua",
        "Pháp Sư Bất Đắc Dĩ phần 2 cắt tập 14_Đối đấu với ác ma giành lại mẹ",
@@ -10423,7 +10753,7 @@
     ]
    },
    "rapphimso9": {
-    "videosScanned": 321,
+    "videosScanned": 316,
     "pages": 11,
     "truncated": false,
     "looseSeries": []
