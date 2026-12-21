@@ -1,23 +1,22 @@
-# TVB coverage — 2026-12-21T11:17:36Z
+# TVB coverage — 2026-12-21T19:02:03Z
 
-tvb-yt.json: **1703 series** (previous file: 1712); new additions: 1; removed: 10 (dedupe: 177)
+tvb-yt.json: **1703 series** (previous file: 1703); new additions: 0; removed: 0 (dedupe: 177)
 
 | channel | playlists on YouTube | in file | excluded | gone from tab |
 |---|---|---|---|---|
-| TVB_Vietnam | 1377 | 1280 | 97 | 5 |
+| TVB_Vietnam | 1377 | 1280 | 97 | 2 |
 | tvbsitcomvietnam | 14 | 14 | 0 | 0 |
-| tvb_kenhkinhdien | 155 | 149 | 6 | 4 |
+| tvb_kenhkinhdien | 155 | 149 | 6 | 0 |
 | tvbtuyentapdacsac | 339 | 69 | 270 | 0 |
-| tvbduyentinh | 90 | 82 | 8 | 2 |
+| tvbduyentinh | 90 | 82 | 8 | 0 |
 | rapphimso9 | 4 | 4 | 0 | 0 |
-| tvblivecung | 162 | 103 | 59 | 1 |
+| tvblivecung | 162 | 103 | 59 | 0 |
 
 Exclusion reasons (all channels):
 - filter: 263
 - dedupe: 177
 
-## New additions (1)
-- [free/TVB_Vietnam] Người Hồng Kông Ở Bắc Kinh — 3 eps (PLirxsEkduv0OKjrzEsxrye_ZsBOiM0WCD)
+## New additions (0)
 
 ## Dedupe (177 copies collapsed)
 - [members/TVB_Vietnam] Đối Tác Hôn Nhân → kept PLIUQoPEXR_es (TVB_Vietnam/gold)
@@ -164,6 +163,6 @@ Resolved titles: 803; claimed by a series in the file: 638; unclaimed: 165 (foun
 - FOUND-NOT-IN-FILE: Thiên Tử Đồ Long (tmdb 109197): PLVY6WCT1_gMVS4nUl0B34SONnbweoT-cg [clips/tvbtuyentapdacsac], PLVY6WCT1_gMXNXz_yhGTUrxP5VO2UCm7- [clips/tvbtuyentapdacsac]
 - FOUND-NOT-IN-FILE: Đội Chống Tệ Nạn (tmdb 87621): PLVY6WCT1_gMUNE64eu4FSaz9hxXkLKeVV [clips/tvbtuyentapdacsac]
 
-## Warnings: 40 partial fetches (fetched notably fewer episodes than the catalogue lists — usually videos deleted/private on YouTube's side); details in tvb-coverage.json
+## Warnings: 5 partial fetches (fetched notably fewer episodes than the catalogue lists — usually videos deleted/private on YouTube's side); details in tvb-coverage.json
 
 Loose-video probe: 2026-12-21T11:13:13Z (per-channel findings in tvb-coverage.json)
