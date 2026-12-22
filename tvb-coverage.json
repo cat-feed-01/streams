@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-22T13:01:25Z",
+ "generatedAt": "2026-12-22T19:02:15Z",
  "forFile": "tvb-yt.json",
- "fileGeneratedAt": "2026-12-22T13:01:25Z",
+ "fileGeneratedAt": "2026-12-22T19:02:14Z",
  "seriesInFile": 1702,
  "seriesInPreviousFile": 1702,
  "guard": {
@@ -4816,7 +4816,7 @@
     "title": "Gặp Lại Người Bên Gối",
     "channel": "TVB_Vietnam",
     "tier": "free",
-    "episodes": 9,
+    "episodes": 10,
     "keptPid": "PLirxsEkduv0NItLjc8brq7M6nIpne62Hq",
     "keptChannel": "TVB_Vietnam",
     "keptTier": "gold",
@@ -7212,12 +7212,20 @@
  "warnings": {
   "suspiciousPartialFetches": [
    {
-    "pid": "PLRMJG_SGxpM4",
+    "pid": "PLeNo-kNsx9HA",
     "tier": "free",
-    "channel": "tvb_kenhkinhdien",
-    "title": "Anh Hùng Thủy Hử",
-    "episodeCount": 20,
-    "fetched": 12
+    "channel": "TVB_Vietnam",
+    "title": "Gặp Lại Người Bên Gối",
+    "episodeCount": 25,
+    "fetched": 10
+   },
+   {
+    "pid": "PLf9R6EtlG0c4",
+    "tier": "free",
+    "channel": "tvbsitcomvietnam",
+    "title": "Mái Ấm Gia Đình Phần 2",
+    "episodeCount": 96,
+    "fetched": 70
    },
    {
     "pid": "PLVY6WCT1_gMUqJh_hNp2tkQTf_Px0HtUM",
