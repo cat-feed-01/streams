@@ -1,10 +1,10 @@
-# TVB coverage — 2026-12-24T01:01:28Z
+# TVB coverage — 2026-12-24T11:17:35Z
 
-tvb-yt.json: **1701 series** (previous file: 1701); new additions: 0; removed: 0 (dedupe: 177)
+tvb-yt.json: **1702 series** (previous file: 1701); new additions: 1; removed: 0 (dedupe: 177)
 
 | channel | playlists on YouTube | in file | excluded | gone from tab |
 |---|---|---|---|---|
-| TVB_Vietnam | 1377 | 1279 | 98 | 2 |
+| TVB_Vietnam | 1378 | 1280 | 98 | 2 |
 | tvbsitcomvietnam | 14 | 14 | 0 | 0 |
 | tvb_kenhkinhdien | 155 | 149 | 6 | 0 |
 | tvbtuyentapdacsac | 339 | 69 | 270 | 0 |
@@ -16,10 +16,13 @@ Exclusion reasons (all channels):
 - filter: 263
 - dedupe: 177
 
-## New additions (0)
+## New additions (1)
+- [gold/TVB_Vietnam] Mất Trí 24 Giờ — 25 eps (PLID0KTbZjltY)
 
 ## Dedupe (177 copies collapsed)
 - [members/TVB_Vietnam] Đối Tác Hôn Nhân → kept PLIUQoPEXR_es (TVB_Vietnam/gold)
+- [free/TVB_Vietnam] Mất Trí 24 Giờ → kept PLID0KTbZjltY (TVB_Vietnam/gold)
+- [free/tvblivecung] Mất Trí 24 Giờ → kept PLID0KTbZjltY (TVB_Vietnam/gold)
 - [free/tvbduyentinh] Phong Cách Đàn Ông → kept PLNvZgSiHfE3I (TVB_Vietnam/gold)
 - [gold/TVB_Vietnam] Trạng Sư Hồ Đồ → kept PLOcwU-auuUTw (TVB_Vietnam/gold)
 - [gold/TVB_Vietnam] Dương Quý Phi → kept PLPwxDo2z1IZs (TVB_Vietnam/gold)
@@ -137,8 +140,6 @@ Exclusion reasons (all channels):
 - [free/tvbtuyentapdacsac] Truyện Từ Thế Giới Bên Kia → kept PLirxsEkduv0OC745FVXjpRrMUY0ZoD0XY (TVB_Vietnam/gold)
 - [free/tvbtuyentapdacsac] Tiết Đinh San → kept PLirxsEkduv0Ocnld5DfMGB6vlu4BNwxrg (TVB_Vietnam/gold)
 - [free/tvbtuyentapdacsac] Cương Thi Đạo Trưởng II → kept PLirxsEkduv0MVs79n97GuSuqfJVfUIRMA (TVB_Vietnam/gold)
-- [free/tvblivecung] Ước Mơ Xa Vời → kept PLirxsEkduv0PQH7z5Mg8923l6kEDVZL9F (TVB_Vietnam/gold)
-- [free/tvbtuyentapdacsac] Quyền lực đen tối → kept PLirxsEkduv0OnrVxlloHZrPqZkloOJqHC (TVB_Vietnam/gold)
 - … and 57 more (full list in tvb-coverage.json)
 - KEPT SEPARATE: toa an luong tam (1994): same title+year matched to different tmdbIds (different films sharing a name) — kept separate
 - KEPT SEPARATE: than dieu dai hiep (1983): same title+year matched to different tmdbIds (different films sharing a name) — kept separate
@@ -163,6 +164,6 @@ Resolved titles: 803; claimed by a series in the file: 638; unclaimed: 165 (foun
 - FOUND-NOT-IN-FILE: Thiên Tử Đồ Long (tmdb 109197): PLVY6WCT1_gMVS4nUl0B34SONnbweoT-cg [clips/tvbtuyentapdacsac], PLVY6WCT1_gMXNXz_yhGTUrxP5VO2UCm7- [clips/tvbtuyentapdacsac]
 - FOUND-NOT-IN-FILE: Đội Chống Tệ Nạn (tmdb 87621): PLVY6WCT1_gMUNE64eu4FSaz9hxXkLKeVV [clips/tvbtuyentapdacsac]
 
-## Warnings: 3 partial fetches (fetched notably fewer episodes than the catalogue lists — usually videos deleted/private on YouTube's side); details in tvb-coverage.json
+## Warnings: 38 partial fetches (fetched notably fewer episodes than the catalogue lists — usually videos deleted/private on YouTube's side); details in tvb-coverage.json
 
-Loose-video probe: 2026-12-23T11:13:14Z (per-channel findings in tvb-coverage.json)
+Loose-video probe: 2026-12-24T11:13:16Z (per-channel findings in tvb-coverage.json)
