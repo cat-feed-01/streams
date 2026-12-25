@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-24T00:12:27Z",
+  "generatedAt": "2026-12-25T00:17:25Z",
   "matches": [
     {
       "competition": "premier-league",
@@ -34,6 +34,14 @@
           "official": false,
           "durationSec": null,
           "addedAt": "2026-12-23T00:11:47Z"
+        },
+        {
+          "kind": "youtube",
+          "ref": "50SwZ_a-xqM",
+          "label": "Chelsea Football Club",
+          "official": false,
+          "durationSec": null,
+          "addedAt": "2026-12-25T00:16:04Z"
         }
       ]
     },
@@ -181,6 +189,14 @@
           "official": false,
           "durationSec": null,
           "addedAt": "2026-12-21T00:11:21Z"
+        },
+        {
+          "kind": "youtube",
+          "ref": "Tp4xTWFcYgs",
+          "label": "Ipswich Town FC",
+          "official": false,
+          "durationSec": null,
+          "addedAt": "2026-12-25T00:16:15Z"
         }
       ]
     },
@@ -498,186 +514,6 @@
           "addedAt": "2026-12-22T00:11:55Z"
         }
       ]
-    },
-    {
-      "competition": "conference-league",
-      "home": "Ajax Amsterdam",
-      "away": "Getafe",
-      "scoreHome": 1,
-      "scoreAway": 2,
-      "matchDate": "2026-12-17T20:00:00Z",
-      "espnEventId": "401915731",
-      "sources": []
-    },
-    {
-      "competition": "conference-league",
-      "home": "AS Monaco",
-      "away": "Lincoln Red Imps",
-      "scoreHome": 6,
-      "scoreAway": 0,
-      "matchDate": "2026-12-17T20:00:00Z",
-      "espnEventId": "401915627",
-      "sources": []
-    },
-    {
-      "competition": "conference-league",
-      "home": "Atalanta",
-      "away": "Mjällby AIF",
-      "scoreHome": 4,
-      "scoreAway": 0,
-      "matchDate": "2026-12-17T20:00:00Z",
-      "espnEventId": "401915626",
-      "sources": []
-    },
-    {
-      "competition": "conference-league",
-      "home": "Borac Banja Luka",
-      "away": "Riga FC",
-      "scoreHome": 0,
-      "scoreAway": 6,
-      "matchDate": "2026-12-17T20:00:00Z",
-      "espnEventId": "401915623",
-      "sources": []
-    },
-    {
-      "competition": "conference-league",
-      "home": "Braga",
-      "away": "Egnatia",
-      "scoreHome": 4,
-      "scoreAway": 2,
-      "matchDate": "2026-12-17T20:00:00Z",
-      "espnEventId": "401915614",
-      "sources": []
-    },
-    {
-      "competition": "conference-league",
-      "home": "CSKA Sofia",
-      "away": "FC Thun",
-      "scoreHome": 4,
-      "scoreAway": 1,
-      "matchDate": "2026-12-17T20:00:00Z",
-      "espnEventId": "401915615",
-      "sources": []
-    },
-    {
-      "competition": "conference-league",
-      "home": "FC Lugano",
-      "away": "Sint-Truidense",
-      "scoreHome": 2,
-      "scoreAway": 0,
-      "matchDate": "2026-12-17T20:00:00Z",
-      "espnEventId": "401915625",
-      "sources": []
-    },
-    {
-      "competition": "conference-league",
-      "home": "FC Midtjylland",
-      "away": "Hajduk Split",
-      "scoreHome": 0,
-      "scoreAway": 0,
-      "matchDate": "2026-12-17T20:00:00Z",
-      "espnEventId": "401915730",
-      "sources": []
-    },
-    {
-      "competition": "conference-league",
-      "home": "FC Nordsjælland",
-      "away": "KuPS Kuopio",
-      "scoreHome": 5,
-      "scoreAway": 1,
-      "matchDate": "2026-12-17T20:00:00Z",
-      "espnEventId": "401915729",
-      "sources": []
-    },
-    {
-      "competition": "conference-league",
-      "home": "FC Twente",
-      "away": "Kairat Almaty",
-      "scoreHome": 1,
-      "scoreAway": 0,
-      "matchDate": "2026-12-17T20:00:00Z",
-      "espnEventId": "401915624",
-      "sources": []
-    },
-    {
-      "competition": "conference-league",
-      "home": "Inter D'Escaldes",
-      "away": "AGF",
-      "scoreHome": 0,
-      "scoreAway": 0,
-      "matchDate": "2026-12-17T20:00:00Z",
-      "espnEventId": "401915619",
-      "sources": []
-    },
-    {
-      "competition": "conference-league",
-      "home": "Jablonec",
-      "away": "Iberia 1999",
-      "scoreHome": 1,
-      "scoreAway": 0,
-      "matchDate": "2026-12-17T20:00:00Z",
-      "espnEventId": "401915621",
-      "sources": []
-    },
-    {
-      "competition": "conference-league",
-      "home": "KAA Gent",
-      "away": "SK Brann",
-      "scoreHome": 2,
-      "scoreAway": 0,
-      "matchDate": "2026-12-17T20:00:00Z",
-      "espnEventId": "401915618",
-      "sources": []
-    },
-    {
-      "competition": "conference-league",
-      "home": "Kauno Zalgiris",
-      "away": "SC Freiburg",
-      "scoreHome": 0,
-      "scoreAway": 3,
-      "matchDate": "2026-12-17T20:00:00Z",
-      "espnEventId": "401915620",
-      "sources": []
-    },
-    {
-      "competition": "conference-league",
-      "home": "Pafos",
-      "away": "Heart of Midlothian",
-      "scoreHome": 0,
-      "scoreAway": 2,
-      "matchDate": "2026-12-17T20:00:00Z",
-      "espnEventId": "401915617",
-      "sources": []
-    },
-    {
-      "competition": "conference-league",
-      "home": "Panathinaikos",
-      "away": "Brighton & Hove Albion",
-      "scoreHome": 1,
-      "scoreAway": 1,
-      "matchDate": "2026-12-17T20:00:00Z",
-      "espnEventId": "401915616",
-      "sources": []
-    },
-    {
-      "competition": "conference-league",
-      "home": "Red Star Belgrade",
-      "away": "Trabzonspor",
-      "scoreHome": 2,
-      "scoreAway": 1,
-      "matchDate": "2026-12-17T20:00:00Z",
-      "espnEventId": "401915622",
-      "sources": []
-    },
-    {
-      "competition": "conference-league",
-      "home": "Universitatea Craiova",
-      "away": "F.C. København",
-      "scoreHome": 0,
-      "scoreAway": 3,
-      "matchDate": "2026-12-17T20:00:00Z",
-      "espnEventId": "401915613",
-      "sources": []
     }
   ]
 }
