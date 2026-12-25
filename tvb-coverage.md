@@ -1,6 +1,6 @@
-# TVB coverage — 2026-12-25T11:17:26Z
+# TVB coverage — 2026-12-25T19:02:15Z
 
-tvb-yt.json: **1705 series** (previous file: 1702); new additions: 3; removed: 0 (dedupe: 177)
+tvb-yt.json: **1705 series** (previous file: 1705); new additions: 0; removed: 0 (dedupe: 177)
 
 | channel | playlists on YouTube | in file | excluded | gone from tab |
 |---|---|---|---|---|
@@ -16,10 +16,7 @@ Exclusion reasons (all channels):
 - filter: 263
 - dedupe: 177
 
-## New additions (3)
-- [gold/TVB_Vietnam] Hải Quan Tinh Anh — 27 eps (PLirxsEkduv0PNTHS4BhDyYLelFZvyWRa0)
-- [free/tvbduyentinh] Bảo Hiểm Tình Yêu — 1 eps (PLHAuBA0CivS8)
-- [free/tvbduyentinh] Baby Đến Rồi — 1 eps (PLEFr9oRM4NJ0)
+## New additions (0)
 
 ## Dedupe (177 copies collapsed)
 - [members/TVB_Vietnam] Đối Tác Hôn Nhân → kept PLIUQoPEXR_es (TVB_Vietnam/gold)
@@ -166,6 +163,6 @@ Resolved titles: 803; claimed by a series in the file: 638; unclaimed: 165 (foun
 - FOUND-NOT-IN-FILE: Thiên Tử Đồ Long (tmdb 109197): PLVY6WCT1_gMVS4nUl0B34SONnbweoT-cg [clips/tvbtuyentapdacsac], PLVY6WCT1_gMXNXz_yhGTUrxP5VO2UCm7- [clips/tvbtuyentapdacsac]
 - FOUND-NOT-IN-FILE: Đội Chống Tệ Nạn (tmdb 87621): PLVY6WCT1_gMUNE64eu4FSaz9hxXkLKeVV [clips/tvbtuyentapdacsac]
 
-## Warnings: 38 partial fetches (fetched notably fewer episodes than the catalogue lists — usually videos deleted/private on YouTube's side); details in tvb-coverage.json
+## Warnings: 6 partial fetches (fetched notably fewer episodes than the catalogue lists — usually videos deleted/private on YouTube's side); details in tvb-coverage.json
 
 Loose-video probe: 2026-12-25T11:13:10Z (per-channel findings in tvb-coverage.json)
