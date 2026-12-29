@@ -1,14 +1,14 @@
-# TVB coverage — 2026-12-29T01:01:13Z
+# TVB coverage — 2026-12-29T11:17:45Z
 
-tvb-yt.json: **1700 series** (previous file: 1700); new additions: 0; removed: 0 (dedupe: 176)
+tvb-yt.json: **1703 series** (previous file: 1700); new additions: 3; removed: 0 (dedupe: 176)
 
 | channel | playlists on YouTube | in file | excluded | gone from tab |
 |---|---|---|---|---|
 | TVB_Vietnam | 1374 | 1277 | 97 | 2 |
 | tvbsitcomvietnam | 14 | 14 | 0 | 0 |
-| tvb_kenhkinhdien | 153 | 147 | 6 | 0 |
+| tvb_kenhkinhdien | 155 | 149 | 6 | 0 |
 | tvbtuyentapdacsac | 340 | 70 | 270 | 0 |
-| tvbduyentinh | 90 | 83 | 7 | 0 |
+| tvbduyentinh | 91 | 84 | 7 | 0 |
 | rapphimso9 | 4 | 4 | 0 | 0 |
 | tvblivecung | 162 | 103 | 59 | 0 |
 
@@ -16,7 +16,10 @@ Exclusion reasons (all channels):
 - filter: 263
 - dedupe: 176
 
-## New additions (0)
+## New additions (3)
+- [free/tvb_kenhkinhdien] Lãnh Địa Phi Ưng 4K — 4 eps (PLSt2eWg732BI)
+- [free/tvb_kenhkinhdien] Tiên Hạc Thần Châm 4K — 2 eps (PLZJdMSTUtUIc)
+- [free/tvbduyentinh] Tân Chung Vô Diệm — 1 eps (PLIiKrkSg48gw)
 
 ## Dedupe (176 copies collapsed)
 - [members/TVB_Vietnam] Đối Tác Hôn Nhân → kept PLIUQoPEXR_es (TVB_Vietnam/gold)
@@ -163,6 +166,6 @@ Resolved titles: 803; claimed by a series in the file: 638; unclaimed: 165 (foun
 - FOUND-NOT-IN-FILE: Thiên Tử Đồ Long (tmdb 109197): PLVY6WCT1_gMVS4nUl0B34SONnbweoT-cg [clips/tvbtuyentapdacsac], PLVY6WCT1_gMXNXz_yhGTUrxP5VO2UCm7- [clips/tvbtuyentapdacsac]
 - FOUND-NOT-IN-FILE: Đội Chống Tệ Nạn (tmdb 87621): PLVY6WCT1_gMUNE64eu4FSaz9hxXkLKeVV [clips/tvbtuyentapdacsac]
 
-## Warnings: 3 partial fetches (fetched notably fewer episodes than the catalogue lists — usually videos deleted/private on YouTube's side); details in tvb-coverage.json
+## Warnings: 40 partial fetches (fetched notably fewer episodes than the catalogue lists — usually videos deleted/private on YouTube's side); details in tvb-coverage.json
 
-Loose-video probe: 2026-12-28T11:13:00Z (per-channel findings in tvb-coverage.json)
+Loose-video probe: 2026-12-29T11:13:19Z (per-channel findings in tvb-coverage.json)
