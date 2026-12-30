@@ -1,28 +1,29 @@
-# TVB coverage — 2026-12-30T01:02:22Z
+# TVB coverage — 2026-12-30T11:17:28Z
 
-tvb-yt.json: **1703 series** (previous file: 1703); new additions: 0; removed: 0 (dedupe: 176)
+tvb-yt.json: **1703 series** (previous file: 1703); new additions: 2; removed: 2 (dedupe: 175)
 
 | channel | playlists on YouTube | in file | excluded | gone from tab |
 |---|---|---|---|---|
-| TVB_Vietnam | 1374 | 1277 | 97 | 2 |
+| TVB_Vietnam | 1375 | 1278 | 97 | 3 |
 | tvbsitcomvietnam | 14 | 14 | 0 | 0 |
 | tvb_kenhkinhdien | 155 | 149 | 6 | 0 |
 | tvbtuyentapdacsac | 340 | 70 | 270 | 0 |
-| tvbduyentinh | 91 | 84 | 7 | 0 |
+| tvbduyentinh | 89 | 83 | 6 | 1 |
 | rapphimso9 | 4 | 4 | 0 | 0 |
 | tvblivecung | 162 | 103 | 59 | 0 |
 
 Exclusion reasons (all channels):
 - filter: 263
-- dedupe: 176
+- dedupe: 175
 
-## New additions (0)
+## New additions (2)
+- [gold/TVB_Vietnam] Tiên Hạc Thần Châm 4K — 30 eps (PLR9evtGnAOa8)
+- [gold/TVB_Vietnam] Lãnh Địa Phi Ưng 4K — 20 eps (PLMHDHpiljwZo)
 
-## Dedupe (176 copies collapsed)
+## Dedupe (175 copies collapsed)
 - [members/TVB_Vietnam] Đối Tác Hôn Nhân → kept PLIUQoPEXR_es (TVB_Vietnam/gold)
 - [free/TVB_Vietnam] Mất Trí 24 Giờ → kept PLID0KTbZjltY (TVB_Vietnam/gold)
 - [free/tvblivecung] Mất Trí 24 Giờ → kept PLID0KTbZjltY (TVB_Vietnam/gold)
-- [free/tvbduyentinh] Phong Cách Đàn Ông → kept PLNvZgSiHfE3I (TVB_Vietnam/gold)
 - [gold/TVB_Vietnam] Trạng Sư Hồ Đồ → kept PLOcwU-auuUTw (TVB_Vietnam/gold)
 - [gold/TVB_Vietnam] Dương Quý Phi → kept PLPwxDo2z1IZs (TVB_Vietnam/gold)
 - [members/TVB_Vietnam] Quái Kiệt Siêu Hạng → kept PLHyDti5sX_kI (TVB_Vietnam/gold)
@@ -139,7 +140,8 @@ Exclusion reasons (all channels):
 - [free/tvbtuyentapdacsac] Tiết Đinh San → kept PLirxsEkduv0Ocnld5DfMGB6vlu4BNwxrg (TVB_Vietnam/gold)
 - [free/tvbtuyentapdacsac] Cương Thi Đạo Trưởng II → kept PLirxsEkduv0MVs79n97GuSuqfJVfUIRMA (TVB_Vietnam/gold)
 - [free/tvblivecung] Ước Mơ Xa Vời → kept PLirxsEkduv0PQH7z5Mg8923l6kEDVZL9F (TVB_Vietnam/gold)
-- … and 56 more (full list in tvb-coverage.json)
+- [free/tvbtuyentapdacsac] Quyền lực đen tối → kept PLirxsEkduv0OnrVxlloHZrPqZkloOJqHC (TVB_Vietnam/gold)
+- … and 55 more (full list in tvb-coverage.json)
 - KEPT SEPARATE: toa an luong tam (1994): same title+year matched to different tmdbIds (different films sharing a name) — kept separate
 - KEPT SEPARATE: than dieu dai hiep (1983): same title+year matched to different tmdbIds (different films sharing a name) — kept separate
 - KEPT SEPARATE: ma nu si tinh (None): same title+year matched to different tmdbIds (different films sharing a name) — kept separate
@@ -163,6 +165,6 @@ Resolved titles: 803; claimed by a series in the file: 638; unclaimed: 165 (foun
 - FOUND-NOT-IN-FILE: Thiên Tử Đồ Long (tmdb 109197): PLVY6WCT1_gMVS4nUl0B34SONnbweoT-cg [clips/tvbtuyentapdacsac], PLVY6WCT1_gMXNXz_yhGTUrxP5VO2UCm7- [clips/tvbtuyentapdacsac]
 - FOUND-NOT-IN-FILE: Đội Chống Tệ Nạn (tmdb 87621): PLVY6WCT1_gMUNE64eu4FSaz9hxXkLKeVV [clips/tvbtuyentapdacsac]
 
-## Warnings: 5 partial fetches (fetched notably fewer episodes than the catalogue lists — usually videos deleted/private on YouTube's side); details in tvb-coverage.json
+## Warnings: 40 partial fetches (fetched notably fewer episodes than the catalogue lists — usually videos deleted/private on YouTube's side); details in tvb-coverage.json
 
-Loose-video probe: 2026-12-29T11:13:19Z (per-channel findings in tvb-coverage.json)
+Loose-video probe: 2026-12-30T11:13:01Z (per-channel findings in tvb-coverage.json)
