@@ -1,7 +1,88 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-29T00:12:09Z",
+  "generatedAt": "2026-12-30T00:12:16Z",
   "matches": [
+    {
+      "competition": "premier-league",
+      "home": "Everton",
+      "away": "Manchester City",
+      "scoreHome": 0,
+      "scoreAway": 0,
+      "matchDate": "2026-12-29T20:15:00Z",
+      "espnEventId": "401879192",
+      "sources": [
+        {
+          "kind": "youtube",
+          "ref": "j3527Ql4riA",
+          "label": "NBC Sports",
+          "official": true,
+          "durationSec": null,
+          "addedAt": "2026-12-30T00:11:38Z"
+        },
+        {
+          "kind": "youtube",
+          "ref": "NvHpdY9Enlo",
+          "label": "USA Sports",
+          "official": false,
+          "durationSec": null,
+          "addedAt": "2026-12-30T00:11:40Z"
+        }
+      ]
+    },
+    {
+      "competition": "premier-league",
+      "home": "Hull City",
+      "away": "Leeds United",
+      "scoreHome": 0,
+      "scoreAway": 5,
+      "matchDate": "2026-12-29T19:30:00Z",
+      "espnEventId": "401879190",
+      "sources": [
+        {
+          "kind": "youtube",
+          "ref": "8h4jz9ScGDw",
+          "label": "Leeds United Official",
+          "official": false,
+          "durationSec": null,
+          "addedAt": "2026-12-30T00:11:24Z"
+        },
+        {
+          "kind": "youtube",
+          "ref": "bGn0QqwYMbY",
+          "label": "NBC Sports",
+          "official": true,
+          "durationSec": null,
+          "addedAt": "2026-12-30T00:11:25Z"
+        }
+      ]
+    },
+    {
+      "competition": "premier-league",
+      "home": "Tottenham Hotspur",
+      "away": "Brighton & Hove Albion",
+      "scoreHome": 1,
+      "scoreAway": 1,
+      "matchDate": "2026-12-29T19:30:00Z",
+      "espnEventId": "401879186",
+      "sources": [
+        {
+          "kind": "youtube",
+          "ref": "uiva-z0L_Jo",
+          "label": "NBC Sports",
+          "official": true,
+          "durationSec": null,
+          "addedAt": "2026-12-30T00:11:30Z"
+        },
+        {
+          "kind": "youtube",
+          "ref": "UMA3ALFxkQI",
+          "label": "Tottenham Hotspur",
+          "official": false,
+          "durationSec": null,
+          "addedAt": "2026-12-30T00:11:32Z"
+        }
+      ]
+    },
     {
       "competition": "premier-league",
       "home": "Crystal Palace",
@@ -34,6 +115,14 @@
           "official": false,
           "durationSec": null,
           "addedAt": "2026-12-29T00:11:40Z"
+        },
+        {
+          "kind": "youtube",
+          "ref": "tlY_O_Y9Z7Y",
+          "label": "Arsenal",
+          "official": false,
+          "durationSec": null,
+          "addedAt": "2026-12-30T00:12:00Z"
         }
       ]
     },
@@ -88,6 +177,14 @@
           "official": false,
           "durationSec": null,
           "addedAt": "2026-12-28T00:11:19Z"
+        },
+        {
+          "kind": "youtube",
+          "ref": "Y-yYgiEA0Js",
+          "label": "Chelsea Football Club",
+          "official": false,
+          "durationSec": null,
+          "addedAt": "2026-12-30T00:11:45Z"
         }
       ]
     },
