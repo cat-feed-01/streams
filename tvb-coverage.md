@@ -1,4 +1,4 @@
-# TVB coverage — 2027-01-02T01:01:48Z
+# TVB coverage — 2027-01-02T11:17:09Z
 
 tvb-yt.json: **1705 series** (previous file: 1705); new additions: 0; removed: 0 (dedupe: 176)
 
@@ -163,6 +163,6 @@ Resolved titles: 803; claimed by a series in the file: 639; unclaimed: 164 (foun
 - FOUND-NOT-IN-FILE: Thiên Tử Đồ Long (tmdb 109197): PLVY6WCT1_gMVS4nUl0B34SONnbweoT-cg [clips/tvbtuyentapdacsac], PLVY6WCT1_gMXNXz_yhGTUrxP5VO2UCm7- [clips/tvbtuyentapdacsac]
 - FOUND-NOT-IN-FILE: Đội Chống Tệ Nạn (tmdb 87621): PLVY6WCT1_gMUNE64eu4FSaz9hxXkLKeVV [clips/tvbtuyentapdacsac]
 
-## Warnings: 5 partial fetches (fetched notably fewer episodes than the catalogue lists — usually videos deleted/private on YouTube's side); details in tvb-coverage.json
+## Warnings: 41 partial fetches (fetched notably fewer episodes than the catalogue lists — usually videos deleted/private on YouTube's side); details in tvb-coverage.json
 
-Loose-video probe: 2027-01-01T11:12:51Z (per-channel findings in tvb-coverage.json)
+Loose-video probe: 2027-01-02T11:12:52Z (per-channel findings in tvb-coverage.json)
